@@ -1,0 +1,148 @@
+This page shows the output that _metadata-extractor_ produces for a few sample images.
+
+Note that, within each image's metadata, there are multiple directories.  Each directory contains multiple tags.
+
+----
+
+= Image - Nikon E990 Camera =
+
+<a href="http://metadata-extractor.googlecode.com/svn/sample-images/Nikon%20E990.jpg">
+<img src="http://metadata-extractor.googlecode.com/svn/sample-images/Nikon%20E990.jpg" width="300"/><br/>
+Nikon E990.jpg
+</a>
+
+|| *Directory* || *Tag Name* || *Tag Value* ||
+||Exif || Image Description || ||
+||Exif || Make || NIKON ||
+||Exif || Model || E990 ||
+||Exif || Orientation || top, left side ||
+||Exif || X Resolution || 1/300 inches ||
+||Exif || Y Resolution || 1/300 inches ||
+||Exif || Resolution Unit || Inches ||
+||Exif || Software || E990v1.1 ||
+||Exif || Date/Time || 2000:12:30 10:18:16 ||
+||Exif || YCbCr Positioning || Datum point ||
+||Exif || Exposure Time || 10/3441 sec ||
+||Exif || F-Number || F7 ||
+||Exif || Exposure Program || Program normal ||
+||Exif || ISO Speed Ratings || 100 ||
+||Exif || Exif Version || 2.10 ||
+||Exif || Date/Time Original || 2000:12:30 10:18:16 ||
+||Exif || Date/Time Digitized || 2000:12:30 10:18:16 ||
+||Exif || Components Configuration || YCbCr ||
+||Exif || Compressed Bits Per Pixel || 3 bits/pixel ||
+||Exif || Exposure Bias Value || 0 ||
+||Exif || Max Aperture Value || F3.4 ||
+||Exif || Metering Mode || Multi-segment ||
+||Exif || Light Source || Unknown ||
+||Exif || Flash || No flash fired ||
+||Exif || Focal Length || 8.2 mm ||
+||Exif || User Comment || ||
+||Exif || !FlashPix Version || 1.00 ||
+||Exif || Color Space || sRGB ||
+||Exif || Exif Image Width || 2048 pixels ||
+||Exif || Exif Image Height || 1536 pixels ||
+||Exif || File Source || Digital Still Camera (DSC) ||
+||Exif || Scene Type || Directly photographed image ||
+||Exif || Compression || JPEG compression ||
+||Exif || Thumbnail Offset || 4084 bytes ||
+||Exif || Thumbnail Length || 8680 bytes ||
+||Exif || Thumbnail Data || _<8680 bytes of thumbnail data>_ ||
+||Nikon Makernote || Makernote Unknown 1 || ||
+||Nikon Makernote || ISO Setting || Unknown (0 0) ||
+||Nikon Makernote || Color Mode || COLOR ||
+||Nikon Makernote || Quality || FINE ||
+||Nikon Makernote || White Balance || AUTO ||
+||Nikon Makernote || Image Sharpening || AUTO ||
+||Nikon Makernote || Focus Mode || AF-C ||
+||Nikon Makernote || Flash Setting || NORMAL ||
+||Nikon Makernote || Makernote Unknown 2 || 4416/500 ||
+||Nikon Makernote || ISO Selection || AUTO ||
+||Nikon Makernote || Image Adjustment || AUTO ||
+||Nikon Makernote || Adapter || OFF ||
+||Nikon Makernote || Focus Distance || 0 ||
+||Nikon Makernote || Digital Zoom || No digital zoom ||
+||Nikon Makernote || AF Focus Position || Unknown () ||
+||Nikon Makernote || Data Dump || ||
+||Interoperability || Interoperability Index || Recommended Exif Interoperability Rules (!ExifR98) ||
+||Interoperability || Interoperability Version || 1.00 ||
+
+
+----
+
+= Image - !FujiFilm !FinePixS1Pro Camera =
+
+<a href="http://metadata-extractor.googlecode.com/svn/sample-images/FujiFilm%20FinePixS1Pro%20(1).jpg">
+<img src="http://metadata-extractor.googlecode.com/svn/sample-images/FujiFilm%20FinePixS1Pro%20(1).jpg" width="300"/><br/>
+!FujiFilm !FinePixS1Pro (1).jpg
+</a>
+
+This image (provided by Ian Britton) contains both GPS and IPTC directories.
+
+|| *Directory* || *Tag Name* || *Tag Value* ||
+||Exif || Image Description || Communications ||
+||Exif || Make || FUJIFILM ||
+||Exif || Model || !FinePixS1Pro ||
+||Exif || Orientation || top, left side ||
+||Exif || X Resolution || 1/72 inches ||
+||Exif || Y Resolution || 1/72 inches ||
+||Exif || Resolution Unit || Inches ||
+||Exif || Software || Adobe Photoshop 7.0 ||
+||Exif || Date/Time || 2002:07:19 13:28:10 ||
+||Exif || Artist || Ian Britton ||
+||Exif || YCbCr Positioning || Datum point ||
+||Exif || Reference Black/White || (0,128,128) (255,255,255) ||
+||Exif || Copyright || ian Britton - !FreeFoto.com ||
+||Exif || F-Number || F0.6 ||
+||Exif || Exposure Program || Shutter priority ||
+||Exif || ISO Speed Ratings || 0 ||
+||Exif || Exif Version || 2.00 ||
+||Exif || Date/Time Original || 2002:07:13 15:58:28 ||
+||Exif || Date/Time Digitized || 2002:07:13 15:58:28 ||
+||Exif || Components Configuration || YCbCr ||
+||Exif || Shutter Speed Value || 1/512 sec ||
+||Exif || Aperture Value || F16 ||
+||Exif || Brightness Value || 436469760/1677721600 ||
+||Exif || Exposure Bias Value || -1090519041/1677721600 ||
+||Exif || Metering Mode || Multi-segment ||
+||Exif || Flash || No flash fired ||
+||Exif || Focal Length || 0.0 mm ||
+||Exif || FlashPix Version || 1.00 ||
+||Exif || Color Space || sRGB ||
+||Exif || Exif Image Width || 2400 pixels ||
+||Exif || Exif Image Height || 1600 pixels ||
+||Exif || Focal Plane X Resolution || 16777216/202178560 inches ||
+||Exif || Focal Plane Y Resolution || 16777216/202178560 inches ||
+||Exif || Focal Plane Resolution Unit || Inches ||
+||Exif || Sensing Method || One-chip color area sensor ||
+||Exif || File Source || Unknown (0) ||
+||Exif || Scene Type || Unknown (0) ||
+||Exif || Compression || JPEG compression ||
+||Exif || Thumbnail Offset || 1038 bytes ||
+||Exif || Thumbnail Length || 3662 bytes ||
+||Exif || Thumbnail Data || _<3662 bytes of thumbnail data>_ ||
+||GPS || GPS Version ID || 2 2 2 2 ||
+||GPS || GPS Latitude Ref || N ||
+||GPS || GPS Latitude || 54"59'22.800064 ||
+||GPS || GPS Longitude Ref || W ||
+||GPS || GPS Longitude || 1"54'50.99991 ||
+||GPS || GPS Time-Stamp || 14:58:24 UTC ||
+||GPS || GPS Map Datum || WGS84 ||
+||Iptc || Directory Version || 2 ||
+||Iptc || Caption/Abstract || Communications ||
+||Iptc || Writer/Editor || Ian Britton ||
+||Iptc || Headline || Communications ||
+||Iptc || By-line || Ian Britton ||
+||Iptc || By-line Title || Photographer ||
+||Iptc || Credit || Ian Britton ||
+||Iptc || Source || !FreeFoto.com ||
+||Iptc || Object Name || Communications ||
+||Iptc || Date Created || Thu Jun 20 00:00:00 BST 2002 ||
+||Iptc || City || ||
+||Iptc || Province/State || ||
+||Iptc || Country/Primary Location || Ubited Kingdom ||
+||Iptc || Category || BUS ||
+||Iptc || Supplemental Category(s) || Communications ||
+||Iptc || Urgency || 53 ||
+||Iptc || Keywords || Communications ||
+||Iptc || Copyright Notice || ian Britton - FreeFoto.com ||

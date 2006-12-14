@@ -1,0 +1,79 @@
+#summary Sample code to get you started
+#labels Featured
+
+Using this library is straightforward.  Conceptually there are two steps to its usage:
+
+ # Read a {{{Metadata}}} object from an image
+ # Query the {{{Metadata}}} object to retrieve one or more values
+
+*NOTE* Import statements and exception handling code have been omitted for clarity. A fully-featured sample class is available in the source distribution.
+
+----
+
+=Reading {{{Metadata}}} from an Image=
+
+==From a File==
+
+For an image file of any supported type, use:
+
+{{{
+File jpegFile = new File("myImage.jpg");
+Metadata metadata = ImageMetadataReader.readMetadata(jpegFile);
+}}}
+
+If you now the type of file, you can replace {{{ImageMetadataReader}}} with the specific reader, for example {{{JpegMetadataReader}}}.
+
+==From a stream==
+
+{{{
+Metadata metadata = ImageMetadataReader.readMetadata(stream);
+}}}
+
+-----
+
+=Query the {{{Metadata}}} Object=
+
+A {{{Metadata}}} object contains zero or more {{{Directory}}} objects.  These in turn contain zero or more {{{Tag}}} objects.  Tags hold values representing the metadata for the source image.
+
+
+
+==Print out all {{{Tag}}} values==
+
+{{{
+// iterate through metadata directories
+Iterator directories = metadata.getDirectoryIterator();
+while (directories.hasNext()) {
+    Directory directory = (Directory)directories.next();
+    // iterate through tags and print to System.out
+    Iterator tags = directory.getTagIterator();
+    while (tags.hasNext()) {
+        Tag tag = (Tag)tags.next();
+        // use Tag.toString()
+        System.out.println(tag);
+    }
+}
+}}}
+
+==Query a specific {{{Tag}}} value==
+
+{{{
+// obtain the Exif directory
+Directory exifDirectory = metadata.getDirectory(ExifDirectory.class);
+// query the tag's value
+Date date = exifDirectory.getDate(ExifDirectory.TAG_DATETIME);
+}}}
+
+Note that tag values have specific data types.  Attempts will be made to convert to the type you request, but this is not always possible.
+
+If you only wish to display a friendly string version of the tag's value, simply call {{{Tag.toString()}}}.  Alternatively, you can wrap the directory with a {{{Descriptor}}} and have strongly-typed access with descriptive method names:
+
+{{{
+// obtain a specific directory
+Directory exifDirectory = metadata.getDirectory(ExifDirectory.class);
+// create a descriptor
+ExifDescriptor exifDescriptor = new ExifDescriptor(exifDirectory);
+// get tag description
+String program = exifDirectory.getDate(ExifDirectory.TAG_EXPOSURE_PROGRAM);
+}}}
+
+In the above example, {{{program}}} would contain a detailed string such as {{{"Manual control"}}} or {{{"Aperture Priority"}}}, whereas the raw tag value is actually an integer.  Descriptors not only decode enum values, but also prepend/append units ("-1 EV", "F2.8") and provide methods that calculate derived properties for convenience.
