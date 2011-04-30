@@ -1,0 +1,27 @@
+#summary A list of projects and organisations that use this library
+
+= Used By =
+
+Metadata Extractor is used in several applications.  Here is a partial list.
+
+ * [http://jalbum.net/ jAlbum] David Ekholm's excellent gallery creation tool
+ * [http://oziphototool.alistairdickie.com/ OziPhotoTool] An application for matching GPS data from the OziExplorer with digital camera images
+ * [http://anabuilder.free.fr AnaBuilder] A freeware app for developing 3D relief images (Anaglyph red-blue 3D images)
+ * [http://www.rahulbotics.com/personal-projects/exif-o-matic/ EXIF-O-Matic] An attractive front end application for this library
+ * [http://j-po.sourceforge.net/ JPO - Java Picture Organiser] A platform independent image organisation tool
+ * [http://flagrantdisregard.com/jcap/ JCap] Free photo captioning software
+ * [http://picl.sourceforge.net/ PicL] OpenSource picture labeller
+ * [http://javahmo.sourceforge.net/ Java Home Media Option] A media server for TiVo's Home Media Option
+ * [http://sortimages.sourceforge.net/ SortImages] Renames DSC image files according to their capture date/times
+ * [http://rsb.info.nih.gov/ij/plugins/exif-reader.html Exif Reader] An Exif reading ImageJ plugin, written by Gali Baler
+ * [http://www.orangepics.com/ OrangePics] Online photo gallery
+ * [http://tams-www.informatik.uni-hamburg.de/personal/hendrich/niffler/ Niffler]
+
+The following organisations use the library:
+
+ * IBM
+ * Oracle
+ * Google
+ * Wolfram Research
+
+If you wish to have your project added, please email the author.
