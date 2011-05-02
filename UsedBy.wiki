@@ -17,6 +17,7 @@ Metadata Extractor is used in several applications.  Here is a partial list:
  * [http://www.orangepics.com/ OrangePics] Online photo gallery
  * [http://tams-www.informatik.uni-hamburg.de/personal/hendrich/niffler/ Niffler] Norman Hendrich's image viewing and manipulation application
  * [http://www.sberk.net/jsgal/builder/ JSGalBuilder] Andreas Kreb's application for creating web based galleries
+ * [http://motherlode.ucar.edu/repository RAMADDA] A content management system with a focus on Earth Science data
 
 The following organisations use the library:
 
