@@ -472,8 +472,8 @@ Panasonic DMC-TZ10.jpg
 ||Panasonic Makernote||Unknown tag (0x0022)||0||
 ||Panasonic Makernote||White Balance Bias||0||
 ||Panasonic Makernote||Flash Bias||0||
-||Panasonic Makernote||Internal Serial Number||70 53 52 49 48 48 53 49 49 48 49 57 49 0 80 8||
-||Panasonic Makernote||Exif Version||48 51 48 48||
+||Panasonic Makernote||Internal Serial Number||F541005110191||
+||Panasonic Makernote||Exif Version||3.00||
 ||Panasonic Makernote||Unknown tag (0x0027)||0||
 ||Panasonic Makernote||Color Effect||Off||
 ||Panasonic Makernote||Camera Uptime||129.64 s||
