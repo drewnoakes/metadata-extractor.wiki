@@ -25,8 +25,10 @@ If you now the type of file, you can replace {{{ImageMetadataReader}}} with the 
 
 ==From a stream==
 
+Reading from a stream is much the same, however you can specify whether Metadata Extractor should attempt to retry if bytes were unavailable on the stream.  This can be useful if you are reading image data from a network source, for example.
+
 {{{
-Metadata metadata = ImageMetadataReader.readMetadata(stream);
+Metadata metadata = ImageMetadataReader.readMetadata(stream, waitForBytes);
 }}}
 
 -----
