@@ -19,6 +19,7 @@ Metadata Extractor is used in several applications.  Here is a partial list:
  * [http://www.sberk.net/jsgal/builder/ JSGalBuilder] Andreas Kreb's application for creating web based galleries
  * [http://motherlode.ucar.edu/repository RAMADDA] A content management system with a focus on Earth Science data
  * [http://repossearch.com/ ReposSearch] A full-text search facility for SVN repositories with metadata capabilities
+ * [http://www.animaps.com Animaps] An extension to Google Maps that allows you to author animated maps
 
 The following organisations use the library:
 
