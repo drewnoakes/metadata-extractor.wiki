@@ -30,3 +30,7 @@ Firstly, look online and see whether they're documented somewhere.  Manufacturer
 If there's no information available out there, then grab your camera and start trying various settings and seeing which values change in your image.  A little time spent as a detective may uncover the meaning of one or more makernote tags.
 
 However you find the answer, if Metadata Extractor doesn't understand the tag then either update the code yourself and [http://code.google.com/p/metadata-extractor/issues/entry send in a patch], or document your findings in a [http://code.google.com/p/metadata-extractor/issues/entry feature request].
+
+=== Can I use this library from JRuby? ===
+
+An unknown author produced a [http://pastebin.com/HAFgPFja great example of this on pastebin].
