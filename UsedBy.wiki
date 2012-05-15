@@ -5,6 +5,7 @@
 Metadata Extractor is used in several applications.  Here is a partial list:
 
  * [http://jalbum.net/ jAlbum] David Ekholm's excellent gallery creation tool
+ * [http://www.nuxeo.com/en Nuxeo] Open source content management platform
  * [http://oziphototool.alistairdickie.com/ OziPhotoTool] An application for matching GPS data from the !OziExplorer with digital camera images
  * [http://anabuilder.free.fr AnaBuilder] A freeware app for developing 3D relief images (Anaglyph red-blue 3D images)
  * [http://www.rahulbotics.com/personal-projects/exif-o-matic/ EXIF-O-Matic] An attractive front end application for this library
