@@ -1,0 +1,28 @@
+= Troubleshooting =
+
+==Adobe XMP Parsing Exception==
+
+Some users observe an exception from Adobe's XMP library:
+
+{{{
+java.lang.AbstractMethodError: javax.xml.parsers.DocumentBuilderFactory.setFeature(Ljava/lang/String;Z)V
+	at com.adobe.xmp.impl.XMPMetaParser.createDocumentBuilderFactory(Unknown Source)
+	at com.adobe.xmp.impl.XMPMetaParser.<clinit>(Unknown Source)
+	at com.adobe.xmp.XMPMetaFactory.parseFromBuffer(Unknown Source)
+	at com.adobe.xmp.XMPMetaFactory.parseFromBuffer(Unknown Source)
+	at com.drew.metadata.xmp.XmpReader.extract(Unknown Source)
+	at com.drew.imaging.jpeg.JpegMetadataReader.extractMetadataFromJpegSegmentReader(Unknown Source)
+	at com.drew.imaging.jpeg.JpegMetadataReader.readMetadata(Unknown Source)
+	at com.drew.imaging.ImageMetadataReader.readMetadata(Unknown Source)
+	at com.drew.imaging.ImageMetadataReader.readMetadata(Unknown Source)
+}}}
+
+Normally, metadata-extractor will catch exceptions and flag certain metadata directories as having parse problems, however this [http://docs.oracle.com/javase/1.4.2/docs/api/java/lang/AbstractMethodError.html AbstractMethodException] is a subclass of {{{Error}}} which is considered _uncatchable_, at least according to good practice.
+
+This specific error is described as follows:
+
+  Normally, this error is caught by the compiler; this error can only occur at run time if the definition of some class has incompatibly changed since the currently executing method was last compiled.
+
+Therefore you can reason that an unexpected version of a jar is being used at runtime.
+
+Some [http://code.google.com/p/metadata-extractor/issues/detail?id=34 users have said] that this can be caused by an incompatible version of {{{xercesImpl.jar}}}.
