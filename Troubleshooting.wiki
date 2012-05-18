@@ -2,7 +2,7 @@
 
 ==Adobe XMP Parsing Exception==
 
-===AbstractMethodError===
+===!AbstractMethodError===
 
 Some users observe an exception from Adobe's XMP library:
 
@@ -29,9 +29,9 @@ Therefore you can reason that an unexpected version of a jar is being used at ru
 
 Some [http://code.google.com/p/metadata-extractor/issues/detail?id=34 users have said] that this can be caused by an incompatible version of {{{xercesImpl.jar}}}.
 
-=== NoClassDefFoundError ===
+===!NoClassDefFoundError===
 
-Other users have reported problems resulting in an exception resembling:
+Other users have [http://code.google.com/p/metadata-extractor/issues/detail?id=41 reported problems] resulting in an exception resembling:
 
 {{{
 java.lang.NoClassDefFoundError: com/adobe/xmp/XMPException
