@@ -17,7 +17,7 @@ Note that, within each image's metadata, there are multiple directories.  Each d
 Nikon E990.jpg
 </a>
 
-|| *Directory* || *Tag Name* || *Tag Value* ||
+|| *Directory* || *Tag Name* || *Tag Description* ||
 ||Jpeg||Compression Type||Baseline||
 ||Jpeg||Data Precision||8 bits||
 ||Jpeg||Image Height||1536 pixels||
@@ -93,7 +93,7 @@ Nikon E990.jpg
 FujiFilm FinePixS1Pro (1).jpg
 </a>
 
-|| *Directory* || *Tag Name* || *Tag Value* ||
+|| *Directory* || *Tag Name* || *Tag Description* ||
 ||Jpeg||Compression Type||Baseline||
 ||Jpeg||Data Precision||8 bits||
 ||Jpeg||Image Height||400 pixels||
@@ -235,7 +235,7 @@ FujiFilm FinePixS1Pro (1).jpg
 Apple iPhone 4.jpg
 </a>
 
-|| *Directory* || *Tag Name* || *Tag Value* ||
+|| *Directory* || *Tag Name* || *Tag Description* ||
 ||Jpeg||Compression Type||Baseline||
 ||Jpeg||Data Precision||8 bits||
 ||Jpeg||Image Height||968 pixels||
@@ -327,7 +327,7 @@ Apple iPhone 4.jpg
 HTC Desire.jpg
 </a>
 
-|| *Directory* || *Tag Name* || *Tag Value* ||
+|| *Directory* || *Tag Name* || *Tag Description* ||
 ||Jpeg||Compression Type||Baseline||
 ||Jpeg||Data Precision||8 bits||
 ||Jpeg||Image Height||909 pixels||
@@ -406,7 +406,7 @@ HTC Desire.jpg
 Panasonic DMC-TZ10.jpg
 </a>
 
-|| *Directory* || *Tag Name* || *Tag Value* ||
+|| *Directory* || *Tag Name* || *Tag Description* ||
 ||Jpeg||Compression Type||Baseline||
 ||Jpeg||Data Precision||8 bits||
 ||Jpeg||Image Height||3000 pixels||
