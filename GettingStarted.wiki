@@ -6,11 +6,15 @@ Using this library is straightforward.  Conceptually there are two steps to its 
  # Read a {{{Metadata}}} object from an image
  # Query the {{{Metadata}}} object to retrieve one or more values
 
-*NOTE* Import statements and exception handling code have been omitted for clarity. A fully-featured sample class is available in the source distribution.
+*NOTE:*
+
+ * These examples are based upon version 2.5.0 of the API.  Earlier versions differ slightly.
+ * Import statements and exception handling code have been omitted for clarity.
+ * A fully-featured sample class is available in the source distribution.  
 
 ----
 
-=1. Read {{{Metadata}}} from an Image=
+=1. Read {{{Metadata}}}=
 
 ==From a File==
 
@@ -51,10 +55,10 @@ for (Directory directory : metadata.getDirectories()) {
 
 {{{
 // obtain the Exif directory
-Directory directory = metadata.getDirectory(ExifDirectory.class);
+ExifSubIFDDirectory directory = metadata.getDirectory(ExifSubIFDDirectory.class);
 
 // query the tag's value
-Date date = directory.getDate(ExifDirectory.TAG_DATETIME);
+Date date = directory.getDate(ExifSubIFDDirectory.TAG_DATETIME);
 }}}
 
 Note that tag values have specific data types.  Attempts will be made to convert to the type you request, but this is not always possible.
@@ -65,10 +69,10 @@ If you only wish to display a friendly string version of the tag's value, simply
 
 {{{
 // obtain a specific directory
-Directory directory = metadata.getDirectory(ExifDirectory.class);
+Directory directory = metadata.getDirectory(ExifSubIFDDirectory.class);
 
 // create a descriptor
-ExifDescriptor descriptor = new ExifDescriptor(exifDirectory);
+ExifSubIFDDescriptor descriptor = new ExifSubIFDDescriptor(exifDirectory);
 
 // get tag description
 String program = descriptor.getExposureProgramDescription();
