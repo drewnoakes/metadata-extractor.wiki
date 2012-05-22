@@ -4,6 +4,13 @@
 
 _Released 20 May 2012_
 
+ * Proper handling of all signed/unsigned integer types supported by Exif and Tiff data in general
+ * Fixed bug in processing of unsigned rational values
+ * Converted project hosting from SVN to Git
+ * Rearranged project structure slightly
+   * Tests now have their own folder
+   * Sample code now has its own folder
+
 ==2.5.0-RC3==
 
 _Released 18 Nov 2011_
