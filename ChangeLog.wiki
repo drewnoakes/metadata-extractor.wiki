@@ -8,6 +8,14 @@ _Released 20 May 2012_
 
 _Released 18 Nov 2011_
 
+ * Fixed a bug where adding an offset and length resulting in integer overflow was incorrectly passing a bounds check
+ * Added unit test for {{{IccReader}}}
+ * Added exception handling for parsing of numeric types from strings in {{{XmpReader}}}
+ * Fixed bug in parsing of JFIF data
+ * Added JFIF parsing unit test
+ * Removed ISO description check that multiplied ISO values less than 50 by 200
+ * Created utility class {{{ExtractAppSegmentBytesToFileUtility}}} for writing specific JPG segments to files, and reading them again into {{{byte[]}}} for convenience in unit testing (and keeping source code file size down)
+
 ==2.5.0-RC2==
 
 _Released 27 May 2011_
