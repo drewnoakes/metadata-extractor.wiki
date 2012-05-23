@@ -1,5 +1,24 @@
 #summary History of releases
 
+==2.6.0==
+
+_Released 22 May 2012_
+
+Highlights:
+
+ * Much faster processing of large TIFF files
+ * Easier use of GPS data
+ * Basic support for PSD files
+
+Detail:
+
+ * Added {{{GeoLocation}}} type and updated the means of extracting GPS data from the {{{GpsDirectory}}}
+ * Added a new sample application which produces Google Maps HTML for a directory of photos which contain GPS data
+ * Converted {{{BufferReader}}} from a class to an interface, renaming the prior implementation as {{{ByteArrayReader}}}
+ * Created a new {{{RandomAccessFileReader}}} which allows the processing of files without loading the whole file into memory
+ * Added {{{PsdMetadataReader}}}, {{{PsdReader}}}, {{{PsdHeaderDirectory}}} and {{{PsdHeaderDescriptor}}} classes which offer some basic support for PSD files
+ * Changed base class's {{{MetadataReader.extract}}} method to take a {{{BufferReader}}} instead of a {{{byte[]}}}
+
 ==2.5.1==
 
 _Released 20 May 2012_
