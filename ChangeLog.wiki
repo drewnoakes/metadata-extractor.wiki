@@ -1,5 +1,11 @@
 #summary History of releases
 
+==2.6.1==
+
+_Released 24 May 2012_
+
+ * Fixed a bug in {{{CanonMakernoteDescriptor.getFlashDetailsDescription()}}} where the description was shown as a meaningless integer instead of a string such as "Internal flash" or "External E-TTL"
+
 ==2.6.0==
 
 _Released 22 May 2012_
