@@ -1,5 +1,11 @@
 #summary History of releases
 
+==2.6.2==
+
+_Released 28 May 2012_
+
+ * Fixed a bug in {{{RandomAccessFileReader}}} which would result in string values failing to read correctly from files.  Thanks to Bruce Grant for reporting this issue.
+
 ==2.6.1==
 
 _Released 24 May 2012_
