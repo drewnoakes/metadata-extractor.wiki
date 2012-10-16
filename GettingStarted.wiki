@@ -58,7 +58,7 @@ for (Directory directory : metadata.getDirectories()) {
 ExifSubIFDDirectory directory = metadata.getDirectory(ExifSubIFDDirectory.class);
 
 // query the tag's value
-Date date = directory.getDate(ExifSubIFDDirectory.TAG_DATETIME);
+Date date = directory.getDate(ExifIFD0Directory.TAG_DATETIME);
 }}}
 
 Note that tag values have specific data types.  Attempts will be made to convert to the type you request, but this is not always possible.
