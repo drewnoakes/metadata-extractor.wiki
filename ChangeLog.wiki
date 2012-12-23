@@ -1,5 +1,12 @@
 #summary History of releases
 
+==2.6.4==
+
+_Released 23 December 2012_
+
+ * Targeting JDK 1.6 instead of 1.7.
+ * Added XMP Rating tag.
+
 ==2.6.3==
 
 _Released 28 October 2012_
