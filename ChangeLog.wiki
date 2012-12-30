@@ -273,7 +273,7 @@ Enormous changes to the class and package structure in this release prohibit a c
 Changes support:
 
   * easier future extensibility
-  * Iptc metadata extraction
+  * IPTC metadata extraction
   * multiple directories of tags
   * descriptor class for interpreting values in a given directory
   * multiple media and metadata types
