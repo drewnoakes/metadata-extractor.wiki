@@ -27,3 +27,7 @@ The content of the image is not important. You may take a photo of a white wall 
 Please ensure that the image comes directly from the camera and is not modified by any software.
 
 JPEG and camera raw files are welcome.
+
+You will be credited for your contribution in the commit log, unless you prefer to remain anonymous.
+
+Please be sure to explicitly state that you grant permission to this project to use the image as described on this wiki page.
