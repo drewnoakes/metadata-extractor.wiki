@@ -203,3 +203,4 @@
 || [http://sample-images.metadata-extractor.googlecode.com/git/Sony%20Ericsson%20C905c.jpg Sony Ericsson C905c.jpg] || Sony Ericsson || C905c || 6 || 2.20 ||  Sony || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20ericsson%20c905c.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Sony%20Ericsson%20U10i.jpg Sony Ericsson U10i.jpg] || Sony Ericsson || U10i || 7 || 2.20 ||  Sony || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20ericsson%20u10i.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Traveler%20SX330Z.jpg Traveler SX330Z.jpg] || TRAVELER OPTICAL CO,LTD || SX330Z || 5 || 2.10 ||  (Unknown) || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/traveler%20sx330z.jpg.txt metadata] ||
+
