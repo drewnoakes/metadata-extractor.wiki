@@ -29,5 +29,6 @@ The following organisations use the library:
  * Oracle
  * Google
  * Wolfram Research
+ * [http://www.niwa.co.nz/ National Institute of Water and Atmospheric Research]
 
 If you wish to have your project added, please email the author.
