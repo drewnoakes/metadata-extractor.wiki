@@ -2,28 +2,6 @@
 
 = Image Database Summary =
 
-== TIF Files ==
-
-|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
-|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D300.tif Nikon D300.tif] || NIKON CORPORATION || NIKON D300 || 5 || 2.21 ||  Nikon || Yes (160 x 120) || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d300.tif.txt metadata] ||
-
-== ORF Files ==
-
-|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
-|| [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20Pen%20E-PL1.orf Olympus Pen E-PL1.orf] || OLYMPUS IMAGING CORP.   || E-PL1            || 3 || 2.21 ||  Olympus ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20pen%20e-pl1.orf.txt metadata] ||
-
-== CRW Files ==
-
-|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
-|| [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20EOS%2010D.CRW Canon EOS 10D.CRW] ||  ||  || 1 ||  ||  N/A ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20eos%2010d.crw.txt metadata] ||
-
-== NEF Files ==
-
-|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
-|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D300.nef Nikon D300.nef] || NIKON CORPORATION || NIKON D300 || 4 ||  ||  Nikon ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d300.nef.txt metadata] ||
-|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D70.nef Nikon D70.nef] || NIKON CORPORATION || NIKON D70 || 3 ||  ||  Nikon ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d70.nef.txt metadata] ||
-|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D90.nef Nikon D90.nef] || NIKON CORPORATION || NIKON D90 || 4 ||  ||  Nikon ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d90.nef.txt metadata] ||
-
 == JPG Files ==
 
 || *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
@@ -39,6 +17,7 @@
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20IXUS.jpg Canon IXUS.jpg] || Canon || Canon DIGITAL IXUS || 6 || 2.10 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20ixus.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20IXUS%20300.jpg Canon IXUS 300.jpg] || Canon || Canon DIGITAL IXUS 300 || 6 || 2.10 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20ixus%20300.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20IXUS%20400.jpg Canon IXUS 400.jpg] || Canon || Canon DIGITAL IXUS 400 || 6 || 2.10 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20ixus%20400.jpg.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20IXUS%20430.jpg Canon IXUS 430.jpg] || Canon || Canon DIGITAL IXUS 430 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20ixus%20430.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20IXUS%20750.jpg Canon IXUS 750.jpg] || Canon || Canon DIGITAL IXUS 750 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20ixus%20750.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20IXUS%20v2.jpg Canon IXUS v2.jpg] || Canon || Canon DIGITAL IXUS v2 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20ixus%20v2.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20IXUS%20v3.jpg Canon IXUS v3.jpg] || Canon || Canon DIGITAL IXUS v3 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20ixus%20v3.jpg.txt metadata] ||
@@ -73,6 +52,7 @@
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20PowerShot%20S40%20(1).jpg Canon PowerShot S40 (1).jpg] || Canon || Canon !PowerShot S40 || 5 || 2.10 ||  Canon ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20powershot%20s40%20(1).jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20PowerShot%20S40%20(2).jpg Canon PowerShot S40 (2).jpg] || Canon || Canon !PowerShot S40 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20powershot%20s40%20(2).jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20PowerShot%20S400.jpg Canon PowerShot S400.jpg] || Canon || Canon !PowerShot S400 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20powershot%20s400.jpg.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20Powershot%20S90.jpg Canon Powershot S90.jpg] || Canon || Canon !PowerShot S90 || 9 || 2.21 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20powershot%20s90.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20PowerShot%20S95.jpg Canon PowerShot S95.jpg] || Canon || Canon !PowerShot S95 || 7 || 2.30 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20powershot%20s95.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20PowerShot%20SD100.jpg Canon PowerShot SD100.jpg] || Canon || Canon !PowerShot SD100 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20powershot%20sd100.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20PowerShot%20SD600.jpg Canon PowerShot SD600.jpg] || Canon || Canon !PowerShot SD600 || 6 || 2.20 ||  Canon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20powershot%20sd600.jpg.txt metadata] ||
@@ -112,6 +92,7 @@
 || [http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20MX-1200.jpg FujiFilm MX-1200.jpg] || FUJIFILM || MX-1200 || 5 || 2.10 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20mx-1200.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20MX1700.jpg FujiFilm MX1700.jpg] || FUJIFILM || MX-1700ZOOM || 5 || 2.10 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20mx1700.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20MX-2900Zoom.jpg FujiFilm MX-2900Zoom.jpg] || FUJIFILM || MX-2900ZOOM || 6 || 2.10 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20mx-2900zoom.jpg.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20X10.jpg FujiFilm X10.jpg] || FUJIFILM || X10 || 6 || 2.30 ||  Fujifilm || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20x10.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/HTC%20Desire.jpg HTC Desire.jpg] || HTC || HTC Desire || 6 || 2.20 ||  N/A ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/htc%20desire.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/HP%20PhotoSmart%20318.jpg HP PhotoSmart 318.jpg] || Hewlett-Packard || HP !PhotoSmart 318 || 5 || 2.10 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/hp%20photosmart%20318.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/HP%20PhotoSmart%20C812.jpg HP PhotoSmart C812.jpg] || Hewlett-Packard || HP !PhotoSmart C812 (V09.33) || 6 || 2.10 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/hp%20photosmart%20c812.jpg.txt metadata] ||
@@ -121,6 +102,7 @@
 || [http://sample-images.metadata-extractor.googlecode.com/git/Konica%20Q-M100%20(2).jpg Konica Q-M100 (2).jpg] || KONICA CORPORATION || Konica Digital Camera Q-M100 || 5 || 2.00 ||  (Unknown) || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/konica%20q-m100%20(2).jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Kyocera%20FC-S3.jpg Kyocera FC-S3.jpg] || KYOCERA || FC-S3 || 7 || 2.10 ||  Kyocera/Contax || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/kyocera%20fc-s3.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Kodak%20ProBack.jpg Kodak ProBack.jpg] || Kodak || !ProBack || 6 || 2.10 ||  N/A || Yes (156 x 111) || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/kodak%20proback.jpg.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Nexus%204.jpg Nexus 4.jpg] || LGE || Nexus 4 || 6 || 2.20 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nexus%204.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Minolta%20DiMAGE%20X.jpg Minolta DiMAGE X.jpg] || MINOLTA CO.,LTD || DiMAGE X || 6 || 2.10 ||  Olympus || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/minolta%20dimage%20x.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Minolta%20DiMAGE%205.jpg Minolta DiMAGE 5.jpg] || Minolta Co., Ltd. || DiMAGE 5 || 7 || 2.10 ||  Olympus || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/minolta%20dimage%205.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Minolta%20DiMAGE%207.jpg Minolta DiMAGE 7.jpg] || Minolta Co., Ltd. || DiMAGE 7 || 7 || 2.10 ||  Olympus || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/minolta%20dimage%207.jpg.txt metadata] ||
@@ -147,7 +129,10 @@
 || [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D70.jpg Nikon D70.jpg] || NIKON CORPORATION || NIKON D70 || 8 || 2.21 ||  Nikon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d70.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D90.jpg Nikon D90.jpg] || NIKON CORPORATION || NIKON D90 || 7 || 2.21 ||  Nikon || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d90.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Nokia%203110c%20(Mobile%20Phone).jpg Nokia 3110c (Mobile Phone).jpg] || Nokia || 3110c || 4 || 2.20 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nokia%203110c%20(mobile%20phone).jpg.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Nokia%20Lumia%20800.jpg Nokia Lumia 800.jpg] || Nokia || Nokia Lumia 800 || 10 || 2.20 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nokia%20lumia%20800.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Noritsu%20Koki%20QSS.jpg Noritsu Koki QSS.jpg] || Noritsu Koki || QSS || 5 || 2.10 ||  N/A || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/noritsu%20koki%20qss.jpg.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20FE230-X790.jpg Olympus FE230-X790.jpg] || OLYMPUS IMAGING CORP. || FE230/X790 || 9 || 2.21 ||  N/A ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20fe230-x790.jpg.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20PEN%20E-P3.jpg Olympus PEN E-P3.jpg] || OLYMPUS IMAGING CORP.   || E-P3             || 6 || 2.21 ||  Olympus || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20pen%20e-p3.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20S760.jpg Olympus S760.jpg] || OLYMPUS IMAGING CORP.   || u760,S760        || 6 || 2.21 ||  Olympus || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20s760.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20C2040Z.jpg Olympus C2040Z.jpg] || OLYMPUS OPTICAL CO.,LTD || C2040Z || 7 || 2.10 ||  Olympus || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20c2040z.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20C3030Z.jpg Olympus C3030Z.jpg] || OLYMPUS OPTICAL CO.,LTD || C3030Z || 7 || 2.10 ||  Olympus || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20c3030z.jpg.txt metadata] ||
@@ -212,4 +197,27 @@
 || [http://sample-images.metadata-extractor.googlecode.com/git/Sony%20Ericsson%20C905c.jpg Sony Ericsson C905c.jpg] || Sony Ericsson || C905c || 6 || 2.20 ||  Sony || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20ericsson%20c905c.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Sony%20Ericsson%20U10i.jpg Sony Ericsson U10i.jpg] || Sony Ericsson || U10i || 7 || 2.20 ||  Sony || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20ericsson%20u10i.jpg.txt metadata] ||
 || [http://sample-images.metadata-extractor.googlecode.com/git/Traveler%20SX330Z.jpg Traveler SX330Z.jpg] || TRAVELER OPTICAL CO,LTD || SX330Z || 5 || 2.10 ||  (Unknown) || Yes || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/traveler%20sx330z.jpg.txt metadata] ||
+
+== TIF Files ==
+
+|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D300.tif Nikon D300.tif] || NIKON CORPORATION || NIKON D300 || 5 || 2.21 ||  Nikon || Yes (160 x 120) || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d300.tif.txt metadata] ||
+
+== ORF Files ==
+
+|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20PEN%20E-P3.orf Olympus PEN E-P3.orf] || OLYMPUS IMAGING CORP.   || E-P3             || 3 || 2.21 ||  Olympus ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20pen%20e-p3.orf.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20Pen%20E-PL1.orf Olympus Pen E-PL1.orf] || OLYMPUS IMAGING CORP.   || E-PL1            || 3 || 2.21 ||  Olympus ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20pen%20e-pl1.orf.txt metadata] ||
+
+== CRW Files ==
+
+|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Canon%20EOS%2010D.CRW Canon EOS 10D.CRW] ||  ||  || 1 ||  ||  N/A ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20eos%2010d.crw.txt metadata] ||
+
+== NEF Files ==
+
+|| *File* || *Manufacturer* || *Model* || *Dir Count* || *Exif?* || *Makernote*  || *Thumbnail* || *All Data* ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D300.nef Nikon D300.nef] || NIKON CORPORATION || NIKON D300 || 4 ||  ||  Nikon ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d300.nef.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D70.nef Nikon D70.nef] || NIKON CORPORATION || NIKON D70 || 3 ||  ||  Nikon ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d70.nef.txt metadata] ||
+|| [http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20D90.nef Nikon D90.nef] || NIKON CORPORATION || NIKON D90 || 4 ||  ||  Nikon ||  || [http://sample-images.metadata-extractor.googlecode.com/git/metadata/nikon%20d90.nef.txt metadata] ||
 
