@@ -18,7 +18,7 @@ Some users observe an exception from Adobe's XMP library:
         at com.drew.imaging.ImageMetadataReader.readMetadata
 
 Normally, metadata-extractor will catch exceptions and flag certain metadata directories as having parse
-problems, however this [AbstractMethodException](http://docs.oracle.com/javase/1.4.2/docs/api/java/lang/AbstractMethodError.html)
+problems, however this [`AbstractMethodException`](http://docs.oracle.com/javase/1.4.2/docs/api/java/lang/AbstractMethodError.html)
 is a subclass of `Error` which is considered _uncatchable_, at least according to good practice.
 
 This specific error is described as follows:
