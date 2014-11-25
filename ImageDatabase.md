@@ -17,11 +17,7 @@ Having a large variety of input files aids in the development of this project.
 
 # Contribute
 
-Despite being a very large collection, camera manufacturers have been busy. It's highly likely that
-you have a camera model that is not present in the list.
-
-If you have an image, you can email it to the author. If the file is too large for email, you might
-like to use a file transfer service such as [wetransfer](https://www.wetransfer.com/).
+Despite being a very large collection, camera manufacturers have been busy producing hundreds of new camera models each year. It's highly likely that you have a camera which is not present in the list.
 
 This is a public resource! If you are kind enough to contribute to it, you must also be careful enough
 to ensure that you have permission to grant use of the image to the project. Be aware that your camera
@@ -33,6 +29,12 @@ interesting photos are more, well, interesting.
 Please ensure that the image comes directly from the camera and is not modified by any software.
 
 JPEG and camera raw files are welcome.
+
+To send the file:
+
+  * Ideally, submit a pull request against [metadata-extractor-images](https://github.com/drewnoakes/metadata-extractor-images)
+  * Alternatively, email me
+  * If the file is too large for email, use a service such as [wetransfer](https://www.wetransfer.com/)
 
 You will be credited for your contribution in the commit log, unless you prefer to remain anonymous.
 
