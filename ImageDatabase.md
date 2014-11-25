@@ -1,10 +1,10 @@
 The metadata-extractor project maintains a database of sample images from many different models
-of camera, scanner, smartphone and software product.
+of camera, scanner, smart phone and software product.
 
 This collection has been largely built by the contributions of many kind people from all over
 the world and internet.
 
-You can [view the full collection here](http://code.google.com/p/metadata-extractor/source/browse?repo=sample-images)
+You can [view the full collection on GitHub](https://github.com/drewnoakes/metadata-extractor-images)
 and use it in any way you see fit.
 
 # Uses
@@ -20,13 +20,12 @@ Having a large variety of input files aids in the development of this project.
 Despite being a very large collection, camera manufacturers have been busy. It's highly likely that
 you have a camera model that is not present in the list.
 
-If you have an image, you can email it to the author. If the
-file is too large for email, you might like to use a file transfer service such as
-[wetransfer](https://www.wetransfer.com/).
+If you have an image, you can email it to the author. If the file is too large for email, you might
+like to use a file transfer service such as [wetransfer](https://www.wetransfer.com/).
 
 This is a public resource! If you are kind enough to contribute to it, you must also be careful enough
 to ensure that you have permission to grant use of the image to the project. Be aware that your camera
-may also support GPS, in which case your location will be included in the image.
+may also support GPS, in which case your location might be included in the image.
 
 The content of the image is not important. You may take a photo of a white wall if you wish, though
 interesting photos are more, well, interesting.
