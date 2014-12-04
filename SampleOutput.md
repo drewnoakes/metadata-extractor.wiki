@@ -6,8 +6,8 @@ Note that, within each image's metadata, there are multiple directories.  Each d
 
 # NIKON - E990
 
-<a href="http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20E990.jpg">
-<img src="http://sample-images.metadata-extractor.googlecode.com/git/Nikon%20E990.jpg" width="300"/><br/>
+<a href="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/Nikon%20E990.jpg">
+<img src="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/Nikon%20E990.jpg" width="300"/><br/>
 Nikon E990.jpg
 </a>
 
@@ -82,8 +82,8 @@ Exif Thumbnail|0x202|Thumbnail Length|8680 bytes
 
 # FUJIFILM - FinePixS1Pro
 
-<a href="http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePixS1Pro%20(1).jpg">
-<img src="http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePixS1Pro%20(1).jpg" width="300"/><br/>
+<a href="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/FujiFilm%20FinePixS1Pro%20(1).jpg">
+<img src="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/FujiFilm%20FinePixS1Pro%20(1).jpg" width="300"/><br/>
 FujiFilm FinePixS1Pro (1).jpg
 </a>
 
@@ -227,8 +227,8 @@ Adobe JPEG|0x3|Color Transform|YCbCr
 
 # Apple - iPhone 4
 
-<a href="http://sample-images.metadata-extractor.googlecode.com/git/Apple%20iPhone%204.jpg">
-<img src="http://sample-images.metadata-extractor.googlecode.com/git/Apple%20iPhone%204.jpg" width="300"/><br/>
+<a href="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/Apple%20iPhone%204.jpg">
+<img src="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/Apple%20iPhone%204.jpg" width="300"/><br/>
 Apple iPhone 4.jpg
 </a>
 
@@ -319,8 +319,8 @@ ICC Profile|0x62545243|Blue TRC|0.0, 0.0000763, 0.0001526, 0.0002289, 0.0003052,
 
 # HTC - HTC Desire
 
-<a href="http://sample-images.metadata-extractor.googlecode.com/git/HTC%20Desire.jpg">
-<img src="http://sample-images.metadata-extractor.googlecode.com/git/HTC%20Desire.jpg" width="300"/><br/>
+<a href="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/HTC%20Desire.jpg">
+<img src="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/HTC%20Desire.jpg" width="300"/><br/>
 HTC Desire.jpg
 </a>
 
@@ -398,8 +398,8 @@ ICC Profile|0x62545243|Blue TRC|0.0, 0.0000763, 0.0001526, 0.0002289, 0.0003052,
 
 # Panasonic - DMC-TZ10
 
-<a href="http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20DMC-TZ10.jpg">
-<img src="http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20DMC-TZ10.jpg" width="300"/><br/>
+<a href="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/Panasonic%20DMC-TZ10.jpg">
+<img src="https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/Panasonic%20DMC-TZ10.jpg" width="300"/><br/>
 Panasonic DMC-TZ10.jpg
 </a>
 
