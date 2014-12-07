@@ -1,3 +1,46 @@
+# 2.7.0
+
+_Released 7 December 2014_
+
+* Features
+  * Added support for PNG, GIF and BMP files.
+  * Added makernote support for:
+    * Leica
+    * Sanyo
+    * Ricoh
+  * Support for character encoding in IPTC data.
+  * Extract IPTC data found in Exif chunks.
+* Improvements
+  * Optimised JPEG processing, avoiding unnecessary IO.
+  * Improved makernote support for:
+    * Canon
+    * Fujifilm
+    * Kodak
+    * Panasonic
+    * Olympus
+    * Sigma
+    * Sony
+  * Javadoc improvements.
+  * Many more unit tests.
+* Bug Fixes
+  * Fixed incorrect rejection of rare but correct JPEG files.
+  * Unit tests work across cultures.
+  * Fixed bug in Lat/Lng coordinates containing a zero value.
+* API Changes
+  * Some `Casio*.TAG_CASIO_*` renamed to `Casio*.TAG_*`
+  * Some `Olympus*.TAG_OLYMPUS_*` renamed to `Olympus*.TAG_*`
+  * Some `Gps*.TAG_GPS_*` renamed to `Gps*.TAG_*`
+* Project
+  * Migrated project to GitHub.
+  * Added Maven `pom.xml` project file.
+  * Targeting JDK 1.5 instead of 1.6.
+  * Update XMPCore to version 5.1.2.
+  * Update junit to version 4.11.0
+  * Introduce [Travis-CI build](https://travis-ci.org/drewnoakes/metadata-extractor)
+
+There are many changes in this release. Please [open an issue](https://github.com/drewnoakes/metadata-extractor/issues)
+if you encounter an API change which is not listed here.
+
 # 2.6.4
 
 _Released 23 December 2012_
@@ -86,7 +129,6 @@ _Released 27 May 2011_
  * Added support for `AdobeJpegDirectory` and related classes, which comes from the APPE JPEG segment, when present
  * Additional API documentation
  * Dealt with some incorrect code analysis warnings
-
 
 # 2.5.0-RC1
 
