@@ -6,7 +6,7 @@ There are several coding tasks available to be worked on in the [issues list](ht
 
 There are a few simple but important guidelines for pull requests. Code not meeting these guidelines will need to be amended before being accepted.
 
-* Keep your commits short and sweet. Only change one thing at a time, and clearly identify the change in the commit message. See the project history for an idea of what this means.
+* Keep your commits short and sweet. Only change one thing at a time, and clearly identify the change in the commit message. See the recent project history for an idea of what this means.
 * Keep your PRs short and sweet. If you have several features you wish to contribute, split them out into separate PRs.
 * Match the existing code style. This include things like brace placement, indentation (spaces not tabs), and so on.
 * No 'churn'. If your IDE changes lots of code automatically, turn that feature off or use a more friendly IDE. If you think a wide-sweeping change should be applied to the codebase, please discuss that on the mailing list and, if agreed, it will be made in a single commit to all code.
