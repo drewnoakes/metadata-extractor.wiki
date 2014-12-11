@@ -18,5 +18,6 @@ Online resources:
 * http://search.cpan.org/~rjbs/Image-MetaData-JPEG-0.156/lib/Image/MetaData/JPEG/TagLists.pod
 * http://www.exiv2.org/tags.html
 * http://www.media.mit.edu/pia/Research/deepview/exif.html
+* https://www.itscj.ipsj.or.jp/itscj_english/iso-ir/ISO-IR.pdf (Escapes for charsets used in ISO 2022)
 
 Please update the wiki with additional relevant resources.
