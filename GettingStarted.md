@@ -1,3 +1,7 @@
+`metadata-extractor` is available via [Maven](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.drewnoakes%22%20AND%20a%3A%22metadata-extractor%22), or via a download from the [releases page](https://github.com/drewnoakes/metadata-extractor/releases).
+
+Ensure both JAR files are available on your classpath: `metadata-extractor-x.x.x.jar` and `xmpcore-x.x.x.jar` (where `x.x.x` represents the version you're using).
+
 Using this library is straightforward.  Conceptually there are two steps to its usage:
 
 1. Read a `Metadata` object from an image
