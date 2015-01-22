@@ -73,7 +73,7 @@ File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 [FujiFilm DX-5.jpg](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20DX-5.jpg)|FUJIFILM|DX-5|7|1.10|N/A|Yes (80 x 60)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20dx-5.jpg.txt)
 [FujiFilm FinePix A303.jpg](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePix%20A303.jpg)|FUJIFILM|FinePix A303  |6|2.20|Fujifilm|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20finepix%20a303.jpg.txt)
 [FujiFilm FinePix F40fd.jpg](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePix%20F40fd.jpg)|FUJIFILM|FinePix F40fd  |6|2.20|Fujifilm|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20finepix%20f40fd.jpg.txt)
-[FujiFilm FinePixS5500.JPG](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePixS5500.JPG)|FUJIFILM|FinePix S5500  |6|2.20|Fujifilm|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20finepixs5500.jpg.txt)
+[FujiFilm FinePixS5500.jpg](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePixS5500.jpg)|FUJIFILM|FinePix S5500  |6|2.20|Fujifilm|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20finepixs5500.jpg.txt)
 [FujiFilm FinePix X100.jpg](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePix%20X100.jpg)|FUJIFILM|FinePix X100|6|2.30|Fujifilm|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20finepix%20x100.jpg.txt)
 [FujiFilm FinePix1400Zoom (1).jpg](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePix1400Zoom%20(1).jpg)|FUJIFILM|FinePix1400Zoom|6|2.10|Fujifilm|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20finepix1400zoom%20(1).jpg.txt)
 [FujiFilm FinePix1400Zoom (2).jpg](http://sample-images.metadata-extractor.googlecode.com/git/FujiFilm%20FinePix1400Zoom%20(2).jpg)|FUJIFILM|FinePix1400Zoom|6|2.10|Fujifilm|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/fujifilm%20finepix1400zoom%20(2).jpg.txt)
@@ -155,7 +155,7 @@ File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 [Panasonic DMC-LC33 (Lumix).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20DMC-LC33%20(Lumix).jpg)|Panasonic|DMC-LC33|6|2.20|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20dmc-lc33%20(lumix).jpg.txt)
 [Panasonic DMC-LC40.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20DMC-LC40.jpg)|Panasonic|DMC-LC40|6|2.20|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20dmc-lc40.jpg.txt)
 [Panasonic DMC-LC70 (Lumix).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20DMC-LC70%20(Lumix).jpg)|Panasonic|DMC-LC70|8|2.20|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20dmc-lc70%20(lumix).jpg.txt)
-[Panasonic DMC-LX3 (Lumix).JPG](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20DMC-LX3%20(Lumix).JPG)|Panasonic|DMC-LX3|8|2.21|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20dmc-lx3%20(lumix).jpg.txt)
+[Panasonic DMC-LX3 (Lumix).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20DMC-LX3%20(Lumix).jpg)|Panasonic|DMC-LX3|8|2.21|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20dmc-lx3%20(lumix).jpg.txt)
 [Panasonic Lumix DMC-LX5.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20Lumix%20DMC-LX5.jpg)|Panasonic|DMC-LX5|6|2.30|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20lumix%20dmc-lx5.jpg.txt)
 [Panasonic Lumix DMC-LX7.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20Lumix%20DMC-LX7.jpg)|Panasonic|DMC-LX7|6|2.30|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20lumix%20dmc-lx7.jpg.txt)
 [Panasonic LZ2.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Panasonic%20LZ2.jpg)|Panasonic|DMC-LZ2|6|2.20|Panasonic|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/panasonic%20lz2.jpg.txt)
@@ -167,7 +167,8 @@ File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 [Samsung GT-I9100 (Galaxy SII).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20GT-I9100%20(Galaxy%20SII).jpg)|SAMSUNG|GT-I9100|4|2.20|(Unknown)|Yes (320 x 240)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20gt-i9100%20(galaxy%20sii).jpg.txt)
 [Samsung GT-I9300 (Galaxy SIII).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20GT-I9300%20(Galaxy%20SIII).jpg)|SAMSUNG|GT-I9300|5|2.20|(Unknown)|Yes (160 x 120)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20gt-i9300%20(galaxy%20siii).jpg.txt)
 [Samsung GT-I9505 (Galaxy S4).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20GT-I9505%20(Galaxy%20S4).jpg)|SAMSUNG|GT-I9505|4|2.20|(Unknown)||[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20gt-i9505%20(galaxy%20s4).jpg.txt)
-[Samsung SM-G850F (Galaxy S5).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20SM-G850F%20(Galaxy%20S5).jpg)|SAMSUNG|SM-G850F|4|2.20|(Unknown)|Yes (512 x 288)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20sm-g850f%20(galaxy%20s5).jpg.txt)
+[Samsung SM-G850F (Galaxy S5 Alpha).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20SM-G850F%20(Galaxy%20S5%20Alpha).jpg)|SAMSUNG|SM-G850F|4|2.20|(Unknown)|Yes (512 x 288)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20sm-g850f%20(galaxy%20s5%20alpha).jpg.txt)
+[Samsung SM-N910F (Galaxy Note 4).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20SM-N910F%20(Galaxy%20Note%204).jpg)|SAMSUNG|SM-N910F|6|2.20|(Unknown)|Yes (512 x 288)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20sm-n910f%20(galaxy%20note%204).jpg.txt)
 [Samsung GT-I9000 (Galaxy S).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20GT-I9000%20(Galaxy%20S).jpg)|SAMSUNG            |GT-I9000|6|2.20|(Unknown)|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20gt-i9000%20(galaxy%20s).jpg.txt)
 [Samsung NV10.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20NV10.jpg)|SAMSUNG TECHWIN|VLUU NV10, NV10|5|2.21|(Unknown)|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20nv10.jpg.txt)
 [Sanyo SR6.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sanyo%20SR6.jpg)|SANYO Electric Co.,Ltd.|SR6 |5|2.00|Sanyo|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sanyo%20sr6.jpg.txt)
@@ -190,17 +191,31 @@ File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 [Sony DigitalMavica.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DigitalMavica.jpg)|SONY|DIGITALMAVICA|8|2.10|N/A|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20digitalmavica.jpg.txt)
 [Sony D700.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20D700.jpg)|SONY|DSC-D700|4|2.00|N/A|Yes (80 x 60)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20d700.jpg.txt)
 [Sony DSC-G1.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-G1.jpg)|SONY|DSC-G1|6|2.21|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-g1.jpg.txt)
-[Sony DSC-H9.JPG](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-H9.JPG)|SONY|DSC-H9|6|2.21|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-h9.jpg.txt)
-[Sony DSC-HX5V (2).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-HX5V%20(2).jpg)|SONY|DSC-HX5V|3||N/A||[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-hx5v%20(2).jpg.txt)
+[Sony DSC-H9.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-H9.jpg)|SONY|DSC-H9|6|2.21|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-h9.jpg.txt)
+[Sony DSC-HX5V (2).jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-HX5V%20(2).jpg)|SONY|DSC-HX5V|8|2.21|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-hx5v%20(2).jpg.txt)
 [Sony DSC-HX5V.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-HX5V.jpg)|SONY|DSC-HX5V|7|2.21|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-hx5v.jpg.txt)
 [Sony DSC-P52.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-P52.jpg)|SONY|DSC-P52|6|2.20|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-p52.jpg.txt)
 [Sony DSC-T5.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSC-T5.jpg)|SONY|DSC-T5|6|2.20|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dsc-t5.jpg.txt)
 [Sony Mavica.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20Mavica.jpg)|SONY|MAVICA|5|2.10|N/A|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20mavica.jpg.txt)
-[Sony NEX-5N.JPG](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20NEX-5N.JPG)|SONY|NEX-5N|6|2.30|Sony||[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20nex-5n.jpg.txt)
+[Sony NEX-5N.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20NEX-5N.jpg)|SONY|NEX-5N|6|2.30|Sony||[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20nex-5n.jpg.txt)
 [Samsung S730.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Samsung%20S730.jpg)|Samsung Techwin|<KENOX S730  / Samsung S730>|5|2.20|(Unknown)|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/samsung%20s730.jpg.txt)
 [Sony Ericsson C905c.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20Ericsson%20C905c.jpg)|Sony Ericsson|C905c|6|2.20|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20ericsson%20c905c.jpg.txt)
 [Sony Ericsson U10i.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20Ericsson%20U10i.jpg)|Sony Ericsson|U10i|7|2.20|Sony|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20ericsson%20u10i.jpg.txt)
 [Traveler SX330Z.jpg](http://sample-images.metadata-extractor.googlecode.com/git/Traveler%20SX330Z.jpg)|TRAVELER OPTICAL CO,LTD|SX330Z|5|2.10|(Unknown)|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/traveler%20sx330z.jpg.txt)
+
+## ARW Files
+
+File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
+----|------------|-----|---------|-----|---------|---------|--------
+[Sony DSLR-A500.arw](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20DSLR-A500.arw)|SONY|DSLR-A500|4|2.21|(Unknown)|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20dslr-a500.arw.txt)
+[Sony NEX-5N.arw](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20NEX-5N.arw)|SONY|NEX-5N|4|2.30|(Unknown)|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20nex-5n.arw.txt)
+[Sony NEX-7.arw](http://sample-images.metadata-extractor.googlecode.com/git/Sony%20NEX-7.arw)|SONY|NEX-7|4|2.30|(Unknown)|Yes|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/sony%20nex-7.arw.txt)
+
+## CR2 Files
+
+File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
+----|------------|-----|---------|-----|---------|---------|--------
+[Canon EOS 7D.cr2](http://sample-images.metadata-extractor.googlecode.com/git/Canon%20EOS%207D.cr2)|Canon|Canon EOS 7D|6|2.21|Canon|Yes (670 x 432)|[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20eos%207d.cr2.txt)
 
 ## TIF Files
 
@@ -214,12 +229,6 @@ File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 ----|------------|-----|---------|-----|---------|---------|--------
 [Olympus PEN E-P3.orf](http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20PEN%20E-P3.orf)|OLYMPUS IMAGING CORP.  |E-P3            |3|2.21|Olympus||[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20pen%20e-p3.orf.txt)
 [Olympus Pen E-PL1.orf](http://sample-images.metadata-extractor.googlecode.com/git/Olympus%20Pen%20E-PL1.orf)|OLYMPUS IMAGING CORP.  |E-PL1           |3|2.21|Olympus||[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/olympus%20pen%20e-pl1.orf.txt)
-
-## CRW Files
-
-File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
-----|------------|-----|---------|-----|---------|---------|--------
-[Canon EOS 10D.CRW](http://sample-images.metadata-extractor.googlecode.com/git/Canon%20EOS%2010D.CRW)|||1||N/A||[metadata](http://sample-images.metadata-extractor.googlecode.com/git/metadata/canon%20eos%2010d.crw.txt)
 
 ## NEF Files
 
