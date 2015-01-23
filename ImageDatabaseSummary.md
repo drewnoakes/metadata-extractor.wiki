@@ -203,6 +203,21 @@ File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 [Sony Ericsson U10i.jpg](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/jpg/Sony%20Ericsson%20U10i.jpg)|Sony Ericsson|U10i|7|2.20|Sony|Yes|[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/jpg/metadata/sony%20ericsson%20u10i.jpg.txt)
 [Traveler SX330Z.jpg](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/jpg/Traveler%20SX330Z.jpg)|TRAVELER OPTICAL CO,LTD|SX330Z|5|2.10|(Unknown)|Yes|[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/jpg/metadata/traveler%20sx330z.jpg.txt)
 
+## BMP Files
+
+File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
+----|------------|-----|---------|-----|---------|---------|--------
+[16color-10x10.bmp](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/bmp/16color-10x10.bmp)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/bmp/metadata/16color-10x10.bmp.txt)
+[24bpp-10x10.bmp](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/bmp/24bpp-10x10.bmp)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/bmp/metadata/24bpp-10x10.bmp.txt)
+[256color-10x10.bmp](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/bmp/256color-10x10.bmp)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/bmp/metadata/256color-10x10.bmp.txt)
+
+## PSD Files
+
+File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
+----|------------|-----|---------|-----|---------|---------|--------
+[10x12x16bit-CMYK.psd](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/psd/10x12x16bit-CMYK.psd)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/psd/metadata/10x12x16bit-cmyk.psd.txt)
+[8x4x8bit-Grayscale.psd](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/psd/8x4x8bit-Grayscale.psd)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/psd/metadata/8x4x8bit-grayscale.psd.txt)
+
 ## ARW Files
 
 File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
@@ -223,12 +238,34 @@ File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 ----|------------|-----|---------|-----|---------|---------|--------
 [Nikon D300.tif](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/tif/Nikon%20D300.tif)|NIKON CORPORATION|NIKON D300|5|2.21|Nikon|Yes (160 x 120)|[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/tif/metadata/nikon%20d300.tif.txt)
 
+## PNG Files
+
+File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
+----|------------|-----|---------|-----|---------|---------|--------
+[dotnet-256x256-alpha-palette.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/dotnet-256x256-alpha-palette.png)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/dotnet-256x256-alpha-palette.png.txt)
+[gimp-8x12-greyscale-alpha-time-background.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/gimp-8x12-greyscale-alpha-time-background.png)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/gimp-8x12-greyscale-alpha-time-background.png.txt)
+[invalid-iCCP-missing-adler32-checksum.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/invalid-iCCP-missing-adler32-checksum.png)|||3||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/invalid-iccp-missing-adler32-checksum.png.txt)
+[mspaint-8x10.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/mspaint-8x10.png)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/mspaint-8x10.png.txt)
+[photoshop-8x12-16colorpalette.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/photoshop-8x12-16colorpalette.png)|||2||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/photoshop-8x12-16colorpalette.png.txt)
+[photoshop-8x12-rgb24-all-metadata.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/photoshop-8x12-rgb24-all-metadata.png)|||2||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/photoshop-8x12-rgb24-all-metadata.png.txt)
+[photoshop-8x12-rgb24-interlaced.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/photoshop-8x12-rgb24-interlaced.png)|||2||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/photoshop-8x12-rgb24-interlaced.png.txt)
+[photoshop-8x12-rgb24.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/photoshop-8x12-rgb24.png)|||2||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/photoshop-8x12-rgb24.png.txt)
+[photoshop-8x12-rgba32-interlaced.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/photoshop-8x12-rgba32-interlaced.png)|||2||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/photoshop-8x12-rgba32-interlaced.png.txt)
+[photoshop-8x12-rgba32.png](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/photoshop-8x12-rgba32.png)|||2||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/png/metadata/photoshop-8x12-rgba32.png.txt)
+
 ## ORF Files
 
 File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
 ----|------------|-----|---------|-----|---------|---------|--------
 [Olympus PEN E-P3.orf](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/orf/Olympus%20PEN%20E-P3.orf)|OLYMPUS IMAGING CORP.  |E-P3            |3|2.21|Olympus||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/orf/metadata/olympus%20pen%20e-p3.orf.txt)
 [Olympus Pen E-PL1.orf](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/orf/Olympus%20Pen%20E-PL1.orf)|OLYMPUS IMAGING CORP.  |E-PL1           |3|2.21|Olympus||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/orf/metadata/olympus%20pen%20e-pl1.orf.txt)
+
+## GIF Files
+
+File|Manufacturer|Model|Dir Count|Exif?|Makernote|Thumbnail|All Data
+----|------------|-----|---------|-----|---------|---------|--------
+[mspaint-10x10.gif](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/gif/mspaint-10x10.gif)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/gif/metadata/mspaint-10x10.gif.txt)
+[photoshop-8x12-32colors-alpha.gif](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/gif/photoshop-8x12-32colors-alpha.gif)|||1||N/A||[metadata](https://raw.githubusercontent.com/drewnoakes/metadata-extractor-images/master/gif/metadata/photoshop-8x12-32colors-alpha.gif.txt)
 
 ## NEF Files
 
