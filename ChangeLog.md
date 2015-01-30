@@ -1,3 +1,23 @@
+# 2.7.1
+
+_Released 26 Jan 2014_
+
+* Fixes
+  * Fix exception related to IPTC character encoding
+  * Fix exception caused by zero-length IPTC tags
+  * Mute exceptions about PNG chunks we don't even process
+* Improvements
+  * Decode more IPTC version tags correctly
+  * Add `Tag.hasTagName()` and `Directory.hasTagName(int)` methods
+  * Extract file type detection to reusable `FileTypeDetector` class
+  * Make file type detection more rigorous
+  * Detect camera RAW formats (still treated as Exif TIFF)
+* API changes
+  * Rename `PngDirectory.TAG_PROFILE_NAME` to `PngDirectory.TAG_ICC_PROFILE_NAME`
+  * Removed `ExifReader`'s TIFF processing functions. Use `TiffReader` instead.
+* Project
+  * Regression test [data set](https://github.com/drewnoakes/metadata-extractor-images) increased significantly
+
 # 2.7.0
 
 _Released 7 December 2014_
