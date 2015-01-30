@@ -1,3 +1,10 @@
+# 2.7.2
+
+_Released 30 Jan 2014_
+
+* Bug Fixes
+  * Fix Tag.hasTagName() to return a boolean
+
 # 2.7.1
 
 _Released 26 Jan 2014_
