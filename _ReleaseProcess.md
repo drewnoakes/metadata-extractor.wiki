@@ -29,9 +29,7 @@
 
         mvn clean deploy
 
-- Review the deployed artifacts via the [Sonatype OSS web UI][2], or directly at:
-
-    > https://oss.sonatype.org/content/repositories/snapshots/com/drewnoakes/metadata-extractor/
+- Review the deployed artifacts via the [Sonatype OSS web UI][2].
 
 ## Release
 
@@ -43,12 +41,30 @@ Or to drop it:
 
     mvn nexus-staging:drop
 
+After a time, it will appear on [Maven Central][3].
+
+## Push
+
+    git push
+    git push --tags
+
+## Make GitHub release
+
+https://github.com/drewnoakes/metadata-extractor/releases
+
+- create .zip bundle using ant
+- write release notes on 'releases' page, attach .zip file, publish
+- copy release notes to wiki
+
 ## Prepare the next release
 
 - Bump the version number in `pom.xml` (as a `-SNAPSHOT`) and `build.xml`.
 - Commit this as `Starting version x.x.x`.
 
+## Announce release on mailing list
 
+TODO
 
 [1]: http://central.sonatype.org/pages/apache-maven.html
 [2]: https://oss.sonatype.org/#nexus-search;quick~drewnoakes
+[3]: http://search.maven.org/#search%7Cga%7C1%7Cdrewnoakes
