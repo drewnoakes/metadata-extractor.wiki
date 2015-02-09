@@ -17,15 +17,16 @@ NOTE:
 
 ## 1. Read `Metadata`
 
+The simplest way to read metadata is to use `ImageMetadataReader`.
+
+If you know the type of file, you can replace `ImageMetadataReader` with the specific reader, for example `JpegMetadataReader`. Using `ImageMetadataReader` is often safer as it uses `FileTypeDetector` to inspect the file's contents in order to determine which decoding method to use and incurs very little overhead.
+
 ### From a File
 
 For an image file of any supported type, use:
 
     File jpegFile = new File("myImage.jpg");
     Metadata metadata = ImageMetadataReader.readMetadata(jpegFile);
-
-If you know the type of file, you can replace `ImageMetadataReader` with the specific reader, for
-example `JpegMetadataReader`. Using `ImageMetadataReader` is often safer as it uses `FileTypeDetector` to inspect the file's contents in order to determine which decoding method to use and incurs very little overhead.
 
 ### From a stream
 
