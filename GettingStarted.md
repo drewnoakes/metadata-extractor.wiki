@@ -25,16 +25,13 @@ For an image file of any supported type, use:
     Metadata metadata = ImageMetadataReader.readMetadata(jpegFile);
 
 If you know the type of file, you can replace `ImageMetadataReader` with the specific reader, for
-example `JpegMetadataReader`.
+example `JpegMetadataReader`. Using `ImageMetadataReader` is often safer as it uses `FileTypeDetector` to inspect the file's contents in order to determine which decoding method to use and incurs very little overhead.
 
 ### From a stream
 
-Reading from a stream is much the same, however you can specify whether Metadata Extractor should
-attempt to retry if bytes were unavailable on the stream.  This can be useful if you are reading
-image data from a network source, for example.
+Reading from a stream is much the same:
 
-    Metadata metadata
-        = ImageMetadataReader.readMetadata(stream, waitForBytes);
+    Metadata metadata = ImageMetadataReader.readMetadata(stream);
 
 -----
 
