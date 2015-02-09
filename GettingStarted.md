@@ -9,9 +9,9 @@ Using this library is straightforward.  Conceptually there are two steps to its 
 
 NOTE:
 
-* These examples are based upon version 2.5.0 of the API.  Earlier versions differ slightly.
+* These examples are based upon version 2.7.2 of the API.  Earlier versions may differ slightly.
 * Import statements and exception handling code have been omitted for clarity.
-* A fully-featured sample class is available in the source distribution.
+* Fully-featured sample classes are [available in the source distribution](https://github.com/drewnoakes/metadata-extractor/tree/master/Samples/com/drew/metadata).
 
 ----
 
