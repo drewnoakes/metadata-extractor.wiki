@@ -33,8 +33,7 @@ JPEG and camera raw files are welcome.
 To send the file:
 
   * Ideally, submit a pull request against [metadata-extractor-images](https://github.com/drewnoakes/metadata-extractor-images)
-  * Alternatively, email me
-  * If the file is too large for email, use a service such as [wetransfer](https://www.wetransfer.com/)
+  * If the file is too large for GitHub issues, use a service such as [wetransfer](https://www.wetransfer.com/)
 
 You will be credited for your contribution in the commit log, unless you prefer to remain anonymous.
 
