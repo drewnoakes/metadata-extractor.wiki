@@ -2,15 +2,16 @@
 
 Metadata Extractor is used in several applications.  Here is a partial list:
 
+* [Apache Tika](http://tika.apache.org/) A content analysis toolkit
 * [jAlbum](http://jalbum.net/) David Ekholm's excellent gallery creation tool
 * [Nuxeo](http://www.nuxeo.com/en) Open source content management platform
-* [OziPhotoTool](http://oziphototool.alistairdickie.com/) An application for matching GPS data from the !OziExplorer with digital camera images
+* [OziPhotoTool](http://oziphototool.alistairdickie.com/) An application for matching GPS data from the OziExplorer with digital camera images
 * [AnaBuilder](http://anabuilder.free.fr) A freeware app for developing 3D relief images (Anaglyph red-blue 3D images)
 * [EXIF-O-Matic](http://www.rahulbotics.com/personal-projects/exif-o-matic/) An attractive front end application for this library
 * [JPO - Java Picture Organiser](http://j-po.sourceforge.net/) A platform independent image organisation tool
 * [JCap](http://flagrantdisregard.com/jcap/) Free photo captioning software
 * [PicL](http://picl.sourceforge.net/) An open source picture labeller
-* [Java Home Media Option](http://javahmo.sourceforge.net/) A media server for !TiVo's Home Media Option
+* [Java Home Media Option](http://javahmo.sourceforge.net/) A media server for TiVo's Home Media Option
 * [SortImages](http://sortimages.sourceforge.net/) Renames DSC image files according to their capture date/times
 * [Exif Reader](http://rsb.info.nih.gov/ij/plugins/exif-reader.html) An Exif reading ImageJ plugin, written by Gali Baler
 * [OrangePics](http://www.orangepics.com/) Online photo gallery
