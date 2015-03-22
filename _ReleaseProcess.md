@@ -21,7 +21,7 @@
 
 - Tag the commit:
 
-    git tag -m "v2.7.1" 2.7.1
+        git tag -m "v2.7.1" 2.7.1
 
 ## Stage
 
