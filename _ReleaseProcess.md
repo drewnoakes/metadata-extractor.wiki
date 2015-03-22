@@ -52,9 +52,9 @@ After a time, it will appear on [Maven Central][3].
 
 https://github.com/drewnoakes/metadata-extractor/releases
 
-- create .zip bundle using ant
-- write release notes on 'releases' page, attach .zip file, publish
-- copy release notes to wiki
+- create .zip bundle using ant task `dist-binaries`
+- write release notes on [releases][4] page, attach .zip file, publish
+- copy release notes to wiki's [ChangeLog][5]
 
 ## Prepare the next release
 
@@ -68,3 +68,5 @@ TODO
 [1]: http://central.sonatype.org/pages/apache-maven.html
 [2]: https://oss.sonatype.org/#nexus-search;quick~drewnoakes
 [3]: http://search.maven.org/#search%7Cga%7C1%7Cdrewnoakes
+[4]: https://github.com/drewnoakes/metadata-extractor/releases
+[5]: https://github.com/drewnoakes/metadata-extractor/wiki/ChangeLog
