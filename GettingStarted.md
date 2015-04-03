@@ -53,7 +53,7 @@ more `Tag` objects.  Tags hold values representing the metadata for the source i
 
     // obtain the Exif directory
     ExifSubIFDDirectory directory
-        = metadata.getDirectory(ExifSubIFDDirectory.class);
+        = metadata.getFirstDirectoryOfType(ExifSubIFDDirectory.class);
 
     // query the tag's value
     Date date
@@ -70,7 +70,7 @@ descriptive method names:
 
     // obtain a specific directory
     Directory directory
-        = metadata.getDirectory(ExifSubIFDDirectory.class);
+        = metadata.getFirstDirectoryOfType(ExifSubIFDDirectory.class);
 
     // create a descriptor
     ExifSubIFDDescriptor descriptor
