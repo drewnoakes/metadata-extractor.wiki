@@ -1,3 +1,13 @@
+# 2.8.1
+
+_Released 20 Apr 2015_
+
+* When a parsing date with no timezone specified, don't use default (assume UTC/GMT) (#97)
+* Formatting of f/stop descriptions changed to `f/2.8` instead of `F2.8`(#97)
+* Extend Exif exposure program decoding (#97)
+* Add Canon LensType tag (#97)
+* Handle XMP data with different (erroneous yet common) preamble in JPEG files (#102)
+
 # 2.8.0
 
 _Released 22 Mar 2015_
