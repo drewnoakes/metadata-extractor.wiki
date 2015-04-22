@@ -33,7 +33,7 @@ _Released 22 Mar 2015_
 _Released 30 Jan 2015_
 
 * Bug Fixes
-  * Fix Tag.hasTagName() to return a boolean
+  * Fix `Tag.hasTagName()` to return a boolean
 
 # 2.7.1
 
