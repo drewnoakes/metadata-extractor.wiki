@@ -25,14 +25,18 @@ If you know the type of file, you can replace `ImageMetadataReader` with the spe
 
 For an image file of any supported type, use:
 
-    File jpegFile = new File("myImage.jpg");
-    Metadata metadata = ImageMetadataReader.readMetadata(jpegFile);
+```java
+File jpegFile = new File("myImage.jpg");
+Metadata metadata = ImageMetadataReader.readMetadata(jpegFile);
+```
 
 ### From a stream
 
 Reading from a stream is much the same:
 
-    Metadata metadata = ImageMetadataReader.readMetadata(stream);
+```java
+Metadata metadata = ImageMetadataReader.readMetadata(stream);
+```
 
 -----
 
@@ -43,21 +47,25 @@ more `Tag` objects.  Tags hold values representing the metadata for the source i
 
 ### Print out all `Tag` values
 
-    for (Directory directory : metadata.getDirectories()) {
-        for (Tag tag : directory.getTags()) {
-            System.out.println(tag);
-        }
+```java
+for (Directory directory : metadata.getDirectories()) {
+    for (Tag tag : directory.getTags()) {
+        System.out.println(tag);
     }
+}
+```
 
 ### Query the raw value of a specific `Tag`
 
-    // obtain the Exif directory
-    ExifSubIFDDirectory directory
-        = metadata.getFirstDirectoryOfType(ExifSubIFDDirectory.class);
+```java
+// obtain the Exif directory
+ExifSubIFDDirectory directory
+    = metadata.getFirstDirectoryOfType(ExifSubIFDDirectory.class);
 
-    // query the tag's value
-    Date date
-        = directory.getDate(ExifSubIFDDirectory.TAG_DATETIME_ORIGINAL);
+// query the tag's value
+Date date
+    = directory.getDate(ExifSubIFDDirectory.TAG_DATETIME_ORIGINAL);
+```
 
 Note that tag values have specific data types.  Attempts will be made to convert to the type you
 request, but this is not always possible.
@@ -68,16 +76,18 @@ If you only wish to display a friendly string version of the tag's value, simply
 Alternatively, you can wrap the directory with a `Descriptor` and have strongly-typed access with
 descriptive method names:
 
-    // obtain a specific directory
-    Directory directory
-        = metadata.getFirstDirectoryOfType(ExifSubIFDDirectory.class);
+```java
+// obtain a specific directory
+Directory directory
+    = metadata.getFirstDirectoryOfType(ExifSubIFDDirectory.class);
 
-    // create a descriptor
-    ExifSubIFDDescriptor descriptor
-        = new ExifSubIFDDescriptor(exifDirectory);
+// create a descriptor
+ExifSubIFDDescriptor descriptor
+    = new ExifSubIFDDescriptor(exifDirectory);
 
-    // get tag description
-    String program = descriptor.getExposureProgramDescription();
+// get tag description
+String program = descriptor.getExposureProgramDescription();
+```
 
 In the above example, `program` would contain a detailed string such as `"Manual control"` or
 `"Aperture Priority"`, whereas the raw tag value is actually an integer.  Descriptors not only
