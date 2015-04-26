@@ -1,3 +1,5 @@
+**NOTE:** [See the releases page for a version which includes hyperlinks to issues and downloads.](https://github.com/drewnoakes/metadata-extractor/releases)
+
 # 2.8.1
 
 _Released 20 Apr 2015_
