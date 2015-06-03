@@ -21,6 +21,7 @@ Metadata Extractor is used in several applications.  Here is a partial list:
 * [ReposSearch](http://repossearch.com/) A full-text search facility for SVN repositories with metadata capabilities
 * [Animaps](http://www.animaps.com) An extension to Google Maps that allows you to author animated maps
 * [bikexperience.de](http://www.bikexperience.de/) Software for recording and mapping cycling expeditions
+* [Scrimage](https://github.com/sksamuel/scrimage) Scala image processing library
 
 The following organisations use the library:
 
