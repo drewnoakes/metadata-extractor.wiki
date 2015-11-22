@@ -91,5 +91,5 @@ String program = descriptor.getExposureProgramDescription();
 
 In the above example, `program` would contain a detailed string such as `"Manual control"` or
 `"Aperture Priority"`, whereas the raw tag value is actually an integer.  Descriptors not only
-decode enum values, but also prepend/append units (`"-1 EV"`, `"F2.8"`) and provide methods that
+decode enum values, but also prepend/append units (`"-1 EV"`, `"f/2.8"`) and provide methods that
 calculate derived properties for convenience.
