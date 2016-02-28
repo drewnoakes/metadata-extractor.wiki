@@ -21,6 +21,7 @@ Metadata Extractor is used in several applications.  Here is a partial list:
 * [bikexperience.de](http://www.bikexperience.de/) Software for recording and mapping cycling expeditions
 * [Scrimage](https://github.com/sksamuel/scrimage) Scala image processing library
 * [Android Foto Finder](https://github.com/k3b/AndroFotoFinder/) A tool to find and view photos on android devices. 
+* [Jambula](http://jambula.sourceforge.net/) Lossless Picture Date Stamper with a GUI
 
 The following organisations use the library:
 
