@@ -2,7 +2,7 @@
 
 # 2.9.0
 
-_Release 5 Apr 2016_
+_Released 5 Apr 2016_
 
 This release contains fixes across the entire project uncovered during the creation of the [official .NET port of this project](https://github.com/drewnoakes/metadata-extractor-dotnet). This new implementation was originally ported from Java to C# by Yakov Danilov (for Imazen LLC). Since then it's been heavily refactored. Going forward, it will be kept functionally equivalent to the Java implementation.
 
