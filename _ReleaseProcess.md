@@ -4,6 +4,25 @@
 
 - [Sonatype OSS & Maven][1]
 
+## Build PC set up
+
+READ THIS: http://central.sonatype.org/pages/apache-maven.html
+
+Can use Maven from IntelliJ, but need to install GPG.
+
+Can also use Maven from Git Bash provided path is set correctly. That is something like:
+
+export PATH=$PATH:/c/Program\ Files\ \(x86\)/JetBrains/IntelliJ\ IDEA\ 2016.1/plugins/maven/lib/maven3/bin
+export PATH=$PATH:/c/Program\ Files/Java/jdk1.7.0_79/bin
+
+http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
+
+    gpg --gen-key
+    gpg --list-keys
+    gpg --list-secret-keys
+    gpg --keyserver hkp://pgp.mit.edu --recv-keys <PUT_KEY_HERE>
+
+
 ## Quality checks
 
 - Run all unit tests.
