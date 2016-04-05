@@ -1,5 +1,89 @@
 **NOTE:** [See the releases page for a version which includes hyperlinks to issues and downloads.](https://github.com/drewnoakes/metadata-extractor/releases)
 
+# 2.9.0
+
+_Release 5 Apr 2016_
+
+This release contains fixes across the entire project uncovered during the creation of the [official .NET port of this project](https://github.com/drewnoakes/metadata-extractor-dotnet). This new implementation was originally ported from Java to C# by Yakov Danilov (for Imazen LLC). Since then it's been heavily refactored. Going forward, it will be kept functionally equivalent to the Java implementation.
+
+Full diff: https://github.com/drewnoakes/metadata-extractor/compare/2.8.1...2.9.0
+
+New features
+
+- Support for RAF files #73 #109
+- Add support for JFXX (JFIF extension) segments
+- Add support for "Ducky" segments, from Photoshop's "Save for Web" feature #115
+- Read JFIF thumb width/height tags
+- Process XMP found in Exif tag 0x02BC #157
+- Process sub-IFD found via Exif tag
+- Support non-standard TIFF format code 13 that points to new IFDs
+- Support arrays of IFD pointers within a tag, not just a single pointer
+- Process additional XMP tags #159
+- Support additional WebP chunk types
+
+Fixes
+
+- Considerable overhaul of date, time and time zone handling across the library #153 #154 #155 #158
+- Attempt to recover from incorrect JPEG segment length by scanning for next marker #121 #129
+- Incorrect PNG chromaticity
+- Potential bound exception in `PhotoshopDirectory`
+- Potential bound exception in `NikonType2MakernoteDescriptor`
+- Incorrect return value from `AdobeJpegDescriptor.getDctEncodeVersionDescription`
+- Typos in `PcxDirectory` tag names
+- Validate Olympus makernote dates
+- Validate ICC dates so exception won't halt reading
+- Validate IPTC dates during parsing
+- Parse IPTC `IptcDirectory.TAG_DIGITAL_DATE_CREATED`
+- Non-`8BIM` Photoshop IRBs don't stop processing #125 #128
+- `TiffReader` attempts to recover from invalid byte ordering #136
+- Correctly handle alternative Olympus makernote preamble #93
+- Clear out fractional seconds from computed dates (PNG and ICC) #146
+- Fix swapped `JpegComponent` methods `getHorizontalSamplingFactor()` and `getVerticalSamplingFactor()` #156
+- Make `GpsDirectory.getGpsDate()` locale independent #160 #161
+- Make `PngMetadataReaderTest` locale independent #162 #163
+
+Description formats
+
+- Standardisation of f-stop descriptions
+- Change formatting of focal length descriptions
+- Use offset in date descriptions, not timezone name
+- ICC value formats
+- Fix typo in 'fluorescent' in `ExifDescriptorBase`
+- Remove trailing space in `PhotoshopDescriptor` output
+- Remove trailing full stop in `ExifDescriptorBase` output
+- Number formatting in Olympus makernote descriptions
+- Don't show lens f-stop range when upper and lower values are identical
+- Update shutter speed value formatting
+- Describe `ExifDescriptorBase.TAG_LENS_SPECIFICATION`
+- Capitalise the name of `XmpDirectory`
+
+API changes
+
+- Deprecate `ExifThumbnailDirectory.TAG_THUMBNAIL_COMPRESSION`
+- Remove unused class `DefaultTagDescriptor`
+- Fix typos in some `OlympusMakernoteDescriptor` description methods
+- In `GifHeaderDirectory` replace `TAG_TRANSPARENT_COLOR_INDEX` with `TAG_BACKGROUND_COLOR_INDEX` #142
+- In `JfifDirectory` replace `getImageWidth`/`Height` with `getResX`/`Y` #143
+- Deprecate `ExifDirectoryBase`'s `TAG_LIGHT_SOURCE` in favour of `TAG_WHITE_BALANCE`
+
+Performance
+
+- Considerable improvement when reading large TIFF files (such as raw files) using `ImageMetadataReader` #164
+- Perform type check outside loop
+- Use Collections.singletonList instead of Arrays.asList with single item
+- Slightly reduce allocations in PNG reader
+- Simplify `Tag.getTagTypeHex()`
+
+Miscellaneous changes
+
+- `Metadata` stores and returns `Directory` instances in the order they were created
+- `FileTypeDetector` throws if stream doesn't support mark/reset
+- unexpected PNG ICC compression method is registered as an error
+- Project now has an SVG logo which looks better on high DPI displays
+- Bump junit version
+- Make Javadoc compilable under Java 8 #137
+- Many documentation and internal fixes
+
 # 2.8.1
 
 _Released 20 Apr 2015_
