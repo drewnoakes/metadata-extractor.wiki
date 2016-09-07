@@ -8,9 +8,11 @@ These images are used in regression tests, and for comparisons between the outpu
 
 Repository sizes are currently (Sep 2016):
 
-* Java - Clone 10.76 MB, Source 1.2 MB, Test Code & Data 2.8 MB
-* .NET - Clone 6.22 MB, Source 1.2 MB, Test Code & Data 2.8 MB
-* Images - Clone 1.47 GB, Source 1.56 GB
+|Language|Clone|Source|Test Files|
+|--------|-----|------|----------|
+| Java | 10.76 MB | 1.2 MB | 2.8 MB |
+| .NET | 6.22 MB | 1.2 MB | 2.8 MB |
+| Images | 1.47 GB | 1.56 GB |
 
 The Java project once included many sample images which are no longer on any live branch, but which still come as part of any clone, because Git (usually) maintains all history in clones. This project originally started with Subversion, during which time several images were added. After moving to Git, many of these were removed, but not from the history. The .NET project started as a conversion of the Java version more recently and doesn't include the full history of the Java project, hence it is smaller.
 
