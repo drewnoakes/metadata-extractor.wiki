@@ -1,6 +1,10 @@
 # Dealing with test data
 
-If the source repositories contained all the test images the library has received over the years, it'd be too large to clone in any reasonable amount of time. Instead, we keep a large number of test images in a separate git repository. These images are used in regression tests, and for comparisons between the outputs of both the .NET and Java implementations.
+If the source repositories contained all the test images the library has received over the years, it'd be too large to clone in any reasonable amount of time. Instead, we keep a large number of test images in a separate git repository:
+
+https://github.com/drewnoakes/metadata-extractor-images/wiki
+
+These images are used in regression tests, and for comparisons between the outputs of both the .NET and Java implementations.
 
 Repository sizes are currently (Sep 2016):
 
