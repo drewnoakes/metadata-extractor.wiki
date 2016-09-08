@@ -18,6 +18,26 @@ The Java project once included many sample images which are no longer on any liv
 
 The images repo is larger on disk than the download size. It's basically add-only, and Git's compression helps a bit. Images are usually well compressed already, especially large ones.
 
+# Running regression tests
+
+When working on the library it's important to test for regressions across the image repository. This can be done manually using a command line tool.
+
+This tool recursively scans a directory, creating a `metadata` folder for each folder containing suitable images, and writes a text file into the metadata folder detailing all metadata and any errors. These metadata files are committed to the images repository. Any changes to the output are identifiable as changes in the images repo.
+
+Note that the Java/.NET versions generally produce the same output, but there are still a few differences. When working on one library, it's good to baseline the metadata before your changes as well as after.
+
+Java ([Source](https://github.com/drewnoakes/metadata-extractor/blob/master/Source/com/drew/tools/ProcessAllImagesInFolderUtility.java)):
+
+```plain
+com.drew.tools.ProcessAllImagesInFolderUtility --text "/path/to/metadata-extractor-images"
+```
+
+.NET ([Source](https://github.com/drewnoakes/metadata-extractor-dotnet/blob/master/MetadataExtractor.Tools.FileProcessor/Program.cs)):
+
+```plain
+MetadataExtractor.FileProcessor.exe --text "/path/to/metadata-extractor-images"
+```
+
 # Unit testing
 
 Images added to the sample image library are accompanied by metadata-extractor's verbose output. Often, adding several variations of images that exercise a piece of code does a better job of assuring QA than a hand written unit test.
