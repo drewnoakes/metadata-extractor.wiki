@@ -36,12 +36,6 @@ http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
 - Commit the version number changes.
 
-## Tagging
-
-- Tag the commit:
-
-        git tag -m "v2.7.1" 2.7.1
-
 ## Stage
 
 - Clean, build, then deploy to Sonatype OSS staging for review:
@@ -61,6 +55,12 @@ Or to drop it:
     mvn nexus-staging:drop
 
 After a time, it will appear on [Maven Central][3].
+
+## Tagging
+
+- Tag the commit:
+
+        git tag -m "v2.7.1" 2.7.1
 
 ## Push
 
