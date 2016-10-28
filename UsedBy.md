@@ -23,6 +23,7 @@ Metadata Extractor is used in several applications.  Here is a partial list:
 * [Android Foto Finder](https://github.com/k3b/AndroFotoFinder/) A tool to find and view photos on android devices. 
 * [Jambula](http://jambula.sourceforge.net/) Lossless Picture Date Stamper with a GUI
 * [Image Plagiarism Checker](https://github.com/saurabheights/ImagePlagiarismChecker)
+* [Image Location Scanner](https://veggiespam.com/ils) A plug-in for both Burp and ZAP security website security testing suites
 
 The following organisations use the library:
 
