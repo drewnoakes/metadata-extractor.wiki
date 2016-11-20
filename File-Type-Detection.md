@@ -3,9 +3,7 @@
 For example:
 
 ```java
-FileTypeDetector detector = new FileTypeDetector();
-
-FileType fileType = detector.detectFileType(myStream);
+FileType fileType = FileTypeDetector.detectFileType(myStream);
 
 if (fileType == FileType.Jpeg) {
     // ...
