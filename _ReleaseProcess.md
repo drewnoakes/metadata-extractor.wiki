@@ -14,6 +14,10 @@ Can also use Maven from Git Bash provided path is set correctly. That is somethi
 
     export PATH=$PATH:/c/Program\ Files\ \(x86\)/JetBrains/IntelliJ\ IDEA\ 2016.1/plugins/maven/lib/maven3/bin
     export PATH=$PATH:/c/Program\ Files/Java/jdk1.7.0_79/bin
+    
+ If using JetBrains Toolbox, the path will be something more like:
+ 
+    export PATH=$PATH:/c/users/drew/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/163.12024.16/plugins/maven/lib/maven3/bin
 
 http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
@@ -31,8 +35,6 @@ http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
 - Set the `<version>` element correctly in `pom.xml`. Note that `-SNAPSHOT` deployments
   are not released to Maven Central.
-
-- Set the `library-version` property correctly in `build.xml`
 
 - Commit the version number changes.
 
@@ -71,18 +73,13 @@ After a time, it will appear on [Maven Central][3].
 
 https://github.com/drewnoakes/metadata-extractor/releases
 
-- create .zip bundle using ant task `dist-binaries`
-- write release notes on [releases][4] page, attach .zip file, publish
+- write release notes on [releases][4] page
 - copy release notes to wiki's [ChangeLog][5]
 
 ## Prepare the next release
 
 - Bump the version number in `pom.xml` (as a `-SNAPSHOT`) and `build.xml`.
 - Commit this as `Starting version x.x.x`.
-
-## Announce release on mailing list
-
-TODO
 
 [1]: http://central.sonatype.org/pages/apache-maven.html
 [2]: https://oss.sonatype.org/#nexus-search;quick~drewnoakes
