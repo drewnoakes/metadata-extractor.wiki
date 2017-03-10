@@ -24,6 +24,7 @@ Metadata Extractor is used in several applications.  Here is a partial list:
 * [Jambula](http://jambula.sourceforge.net/) Lossless Picture Date Stamper with a GUI
 * [Image Plagiarism Checker](https://github.com/saurabheights/ImagePlagiarismChecker)
 * [Image Location Scanner](https://veggiespam.com/ils) A plug-in for both Burp and ZAP security website security testing suites
+* [Mapollage](https://trixon.se/projects/mapollage/) A photo kml generator for Google Earth
 
 The following organisations use the library:
 
