@@ -25,7 +25,7 @@ You can access the complete `XmpMeta` object via the `XmpDirectory.XmpMeta` prop
 ```csharp
 foreach (var xmpDirectory in directories.OfType<XmpDirectory>())
 {
-    foreach (var property in xmpDirectory.XmpMeta)
+    foreach (var property in xmpDirectory.XmpMeta.Properties)
     {
         Console.WriteLine($"{property.Path}: {property.Value}");
     }
