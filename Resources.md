@@ -19,6 +19,5 @@ Online resources:
 * http://www.exiv2.org/tags.html
 * http://www.media.mit.edu/pia/Research/deepview/exif.html
 * https://www.itscj.ipsj.or.jp/itscj_english/iso-ir/ISO-IR.pdf (Escapes for charsets used in ISO 2022)
-* http://www.sno.phy.queensu.ca/~phil/exiftool/TagNames/EXIF.html
 
 Please update the wiki with additional relevant resources.
