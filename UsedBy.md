@@ -25,6 +25,7 @@ Metadata Extractor is used in several applications.  Here is a partial list:
 * [Image Plagiarism Checker](https://github.com/saurabheights/ImagePlagiarismChecker)
 * [Image Location Scanner](https://veggiespam.com/ils) A plug-in for both Burp and ZAP security website security testing suites
 * [Mapollage](https://trixon.se/projects/mapollage/) A photo kml generator for Google Earth
+* [123 Watermark](https://www.123watermark.com/) commercial watermarking software
 
 The following organisations use the library:
 
