@@ -1,4 +1,4 @@
-# Release Process
+# Java Release Process
 
 ## Useful links
 
