@@ -18,8 +18,8 @@
 <h1 align="center" CLASS="zCopyright">Adobe  Photoshop</h1>
 <h1 align="center" CLASS="zCopyright">File Formats</h1>
 <h1 align="center" CLASS="zCopyright">Specification</h1>
-<h3 align="center" CLASS="zCopyright">October 2013</h3>
-<P CLASS="zCopyright">Copyright &copy; 1991-2013 Adobe Systems Incorporated. All rights reserved.</P>
+<h3 align="center" CLASS="zCopyright">August 2016</h3>
+<P CLASS="zCopyright">Copyright &copy; 1991-2016 Adobe Systems Incorporated. All rights reserved.</P>
 <P CLASS="zCopyright">Portions Copyright &copy; 1990-1991, Thomas Knoll.</P>
 <P CLASS="zCopyright"> The information in this document is furnished for informational use only, is subject to change without notice, and should not be construed as a commitment by Adobe Systems Incorporated. Adobe Systems Incorporated assumes no responsibility or liability for any errors or inaccuracies that may appear in this document. The software described in this document is furnished under license and may only be used or copied in accordance with the terms of such license.</P>
 <P CLASS="zCopyright"> Adobe, After Effects, PhotoDeluxe, Adobe Premiere, Photoshop, Adobe Illustrator, Adobe Type Manager, ATM and PostScript are either trademarks or registered trademarks of Adobe Systems Incorporated in the United States and/or other countries. Apple, Macintosh, and Mac are trademarks of Apple Computer, Inc. registered in the United States and other countries. Microsoft and Windows are either registered trademarks or trademarks of Microsoft Corporation in the United States and/or other countries. All other products are the property of their respective owners.</P>
@@ -331,6 +331,11 @@
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x03E9</P></TD>
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 1001</P></TD>
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Macintosh print manager print info record</P></TD>
+          </TR>
+          <TR>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x03EA</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 1002</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Macintosh page format information. No longer read by Photoshop. <EM CLASS="Italic"> (Obsolete)</EM></P></TD>
           </TR>
           <TR>
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x03EB</P></TD>
@@ -747,6 +752,31 @@
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x1B59</P></TD>
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 7001</P></TD>
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Image Ready data sets</P></TD>
+          </TR>
+          <TR>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x1B5A</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 7002</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Image Ready default selected state</P></TD>
+          </TR>
+          <TR>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x1B5B</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 7003</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Image Ready 7 rollover expanded state</P></TD>
+          </TR>
+          <TR>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x1B5C</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 7004</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Image Ready rollover expanded state</P></TD>
+          </TR>
+          <TR>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x1B5D</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 7005</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Image Ready save layer settings</P></TD>
+          </TR>
+          <TR>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x1B5E</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 7006</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Image Ready version</P></TD>
           </TR>
           <TR>
             <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 0x1F40</P></TD>
@@ -3220,11 +3250,11 @@
             </TR>
             <TR>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
-              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Type ( = 'liFD' )</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Type ( = 'liFD' linked file data, 'liFE' linked file external or 'liFA' linked file alias )</P></TD>
             </TR>
             <TR>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
-              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Version ( = 2 )</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Version ( = 1 to 7 )</P></TD>
             </TR>
             <TR>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
@@ -3253,6 +3283,85 @@
             <TR>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Descriptor of open parameters. Only present when above is true.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the type is 'liFE' then a linked file Descriptor is next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Descriptor of linked file parameters. See comment above.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the type is 'liFE' and the version is greater than 3 then the following is present. Year, Month, Day, Hour, Minute, Second is next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Year</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 1</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Month</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 1</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Day</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 1</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Hour</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 1</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Minute</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 8</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Double for the seconds</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the type is 'liFE' then a file size is next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 8</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> File size</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the type is 'liFA' then 4 zeros are next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 8</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> All zeros</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the type is 'liFE' then they bytes of the file are next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Raw bytes of the file.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the version is greater than or equal to 5 then the following is next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> UnicodeString</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Child Document ID.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the version is greater than or equal to 6 then the following is next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Double</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Asset mod time.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the version is greater than or equal to 7 then the following is next.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 1</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Asset locked state, for Libraries assets.</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="2"><P CLASS="CellBody">If the type is 'liFE' and the version is 2 then the following is next.</P></TD>
             </TR>
             <TR>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
@@ -3547,6 +3656,98 @@
             <TR>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Version ( = 16 )</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Descriptor. Based on the Action file format structure (see <A HREF="PhotoshopFileFormats.htm#50577411_21585" CLASS="XRef">See Descriptor structure</A>)<EM CLASS="CheckThis"> </EM> </P></TD>
+            </TR>
+          </TABLE>
+          &nbsp;
+          <P CLASS="FM3Head"> Pixel Source Data <EM CLASS="Italic"> (Photoshop CC)</EM> </P>
+          <P CLASS="Body"> Key is <EM CLASS="Code">'PxSc'</EM>. Data is as follows:</P>
+          <TABLE BORDER="1" style="margin-right: auto; margin-left: 54pt">
+            <CAPTION>
+            <EM CLASS="zTableTitle"> Pixel Source info</EM>
+            </CAPTION>
+            <TR>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Length</P>
+              </TH>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Description</P>
+              </TH>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Version ( = 16 )</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Descriptor. Based on the Action file format structure (see <A HREF="PhotoshopFileFormats.htm#50577411_21585" CLASS="XRef">See Descriptor structure</A>)<EM CLASS="CheckThis"> </EM> </P></TD>
+            </TR>
+          </TABLE>
+          &nbsp;
+          <P CLASS="FM3Head"> Pixel Source Data <EM CLASS="Italic"> (Photoshop CC 2015)</EM> </P>
+          <P CLASS="Body"> Key is <EM CLASS="Code">'PxSD'</EM>. Data is as follows:</P>
+          <TABLE BORDER="1" style="margin-right: auto; margin-left: 54pt">
+            <CAPTION>
+            <EM CLASS="zTableTitle"> Pixel Source info</EM>
+            </CAPTION>
+            <TR>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Length</P>
+              </TH>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Description</P>
+              </TH>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 8</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Length of data to follow</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Raw data for 3D or video layers.</P></TD>
+            </TR>
+          </TABLE>
+          &nbsp;
+          <P CLASS="FM3Head"> Artboard Data <EM CLASS="Italic"> (Photoshop CC 2015)</EM> </P>
+          <P CLASS="Body"> Key is <EM CLASS="Code">'artb'</EM> or <EM CLASS="Code">'artd'</EM> or <EM CLASS="Code">'abdd'</EM>. Data is as follows:</P>
+          <TABLE BORDER="1" style="margin-right: auto; margin-left: 54pt">
+            <CAPTION>
+            <EM CLASS="zTableTitle"> Artboard info</EM>
+            </CAPTION>
+            <TR>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Length</P>
+              </TH>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Description</P>
+              </TH>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Version ( = 16 )</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Descriptor. Based on the Action file format structure (see <A HREF="PhotoshopFileFormats.htm#50577411_21585" CLASS="XRef">See Descriptor structure</A>)<EM CLASS="CheckThis"> </EM> </P></TD>
+            </TR>
+          </TABLE>
+          &nbsp;
+          <P CLASS="FM3Head"> Smart Object Layer Data <EM CLASS="Italic"> (Photoshop CC 2015)</EM> </P>
+          <P CLASS="Body"> Key is <EM CLASS="Code">'SoLE'</EM> . Data is as follows:</P>
+          <TABLE BORDER="1" style="margin-right: auto; margin-left: 54pt">
+            <CAPTION>
+            <EM CLASS="zTableTitle"> Smart Object info</EM>
+            </CAPTION>
+            <TR>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Length</P>
+              </TH>
+              <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Description</P>
+              </TH>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Type ( = 'soLD' )</P></TD>
+            </TR>
+            <TR>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 4</P></TD>
+              <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Version ( = 4 or 5 )</P></TD>
             </TR>
             <TR>
               <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Variable</P></TD>
@@ -4240,11 +4441,13 @@
             <P CLASS="Code-Follow"> 'doub' = Double</P>
             <P CLASS="Code-Follow"> 'UntF' = Unit float</P>
             <P CLASS="Code-Follow"> 'TEXT' = String</P>
-            <P CLASS="Code-Follow"> 'enum'= Enumerated</P>
+            <P CLASS="Code-Follow"> 'enum' = Enumerated</P>
             <P CLASS="Code-Follow"> 'long' = Integer</P>
+            <P CLASS="Code-Follow"> 'comp' = Large Integer</P>
             <P CLASS="Code-Follow"> 'bool' = Boolean</P>
             <P CLASS="Code-Follow"> 'GlbO' = GlobalObject same as Descriptor</P>
-            <P CLASS="Code-Follow"> 'type' or GlbC'= Class</P>
+            <P CLASS="Code-Follow"> 'type' = Class</P>
+            <P CLASS="Code-Follow"> 'GlbC' = Class</P>
             <P CLASS="Code-Follow"> 'alis' = Alias</P>
             <P CLASS="Code-Follow"> 'tdta' = Raw Data</P></TD>
         </TR>
@@ -4497,6 +4700,24 @@
           <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> See the tables above for each possible type</P></TD>
         </TR>
       </TABLE>
+      <DIV>
+        <H6 CLASS="Anchor">&nbsp; </H6>
+        <TABLE BORDER="1" style="margin-right: auto; margin-left: 54pt">
+          <CAPTION>
+          <EM CLASS="zTableTitle"> Large Integer</EM>
+          </CAPTION>
+          <TR>
+            <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Length</P>
+            </TH>
+            <TH ROWSPAN="1" COLSPAN="1"> <P CLASS="CellHead"> Description</P>
+            </TH>
+          </TR>
+          <TR>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> 8</P></TD>
+            <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> Value</P></TD>
+          </TR>
+        </TABLE>
+      </DIV>
       <DIV>
         <H6 CLASS="Anchor">&nbsp; </H6>
         <TABLE BORDER="1" style="margin-right: auto; margin-left: 54pt">
@@ -4838,11 +5059,7 @@
           <TD ROWSPAN="1" COLSPAN="1"><P CLASS="CellBody"> <EM CLASS="Code">.ACT</EM> </P></TD>
         </TR>
       </TABLE>
-      <P CLASS="Body"> There is no version number written in the file. The file is exactly 76</P>
-      <P CLASS="Body"> long, and contains 256 RGB colors:</P>
-      <P CLASS="Bullet"> The first color in the table is index zero.</P>
-      <P CLASS="Bullet"> There are three bytes per color in the order Red, Green, Blue.</P>
-      <P CLASS="Body"> If loaded into the Colors palette, the colors will be installed in the color swatch list as RGB colors.</P>
+      <P CLASS="Body"> There is no version number written in the file. The file is 768 or 772 bytes long and contains 256 RGB colors. The first color in the table is index zero. There are three bytes per color in the order red, green, blue. If the file is 772 bytes long there are 4 additional bytes remaining. Two bytes for the number of colors to use. Two bytes for the color index with the transparency color to use. If loaded into the Colors palette, the colors will be installed in the color swatch list as RGB colors.</P>
     </DIV>
     <DIV>
       <H4 CLASS="FM1HeadTop"> <A NAME="50577411_pgfId-1055819"></A>
