@@ -15,9 +15,15 @@ Can also use Maven from Git Bash provided path is set correctly. That is somethi
     export PATH=$PATH:/c/Program\ Files\ \(x86\)/JetBrains/IntelliJ\ IDEA\ 2016.1/plugins/maven/lib/maven3/bin
     export PATH=$PATH:/c/Program\ Files/Java/jdk1.7.0_79/bin
     
- If using JetBrains Toolbox, the path will be something more like:
+If using JetBrains Toolbox, the path will be something more like:
  
     export PATH=$PATH:/c/users/drew/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/163.12024.16/plugins/maven/lib/maven3/bin
+
+You can search for it via:
+
+    find /c/users/drew/AppData/Local/JetBrains/Toolbox/apps/IDEA-U -name mvn.bat
+
+Make sure to use Maven 3.
 
 http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
@@ -35,6 +41,8 @@ http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
 - Set the `<version>` element correctly in `pom.xml`. Note that `-SNAPSHOT` deployments
   are not released to Maven Central.
+
+- Update the `<version>` element in `README.md`'s POM fragment
 
 - Commit the version number changes.
 
@@ -62,7 +70,7 @@ After a time, it will appear on [Maven Central][3].
 
 - Tag the commit:
 
-        git tag -m "v2.7.1" 2.7.1
+        git tag 2.10.1
 
 ## Push
 
