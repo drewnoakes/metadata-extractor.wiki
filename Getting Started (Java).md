@@ -10,7 +10,7 @@ Using this library is straightforward.  Conceptually there are two steps to its 
 NOTE:
 
 * These examples are based upon version 2.7.2 of the API.  Earlier versions may differ slightly.
-* Import statements and exception handling code have been omitted for clarity.
+* `import` statements and exception handling code have been omitted for clarity.
 * Fully-featured sample classes are [available in the source distribution](https://github.com/drewnoakes/metadata-extractor/tree/master/Samples/com/drew/metadata).
 
 ----
@@ -83,7 +83,7 @@ Directory directory
 
 // create a descriptor
 ExifSubIFDDescriptor descriptor
-    = new ExifSubIFDDescriptor(exifDirectory);
+    = new ExifSubIFDDescriptor(directory);
 
 // get tag description
 String program = descriptor.getExposureProgramDescription();
