@@ -15,13 +15,17 @@ Can also use Maven from Git Bash provided path is set correctly. That is somethi
     export PATH=$PATH:/c/Program\ Files\ \(x86\)/JetBrains/IntelliJ\ IDEA\ 2016.1/plugins/maven/lib/maven3/bin
     export PATH=$PATH:/c/Program\ Files/Java/jdk1.7.0_79/bin
     
+Set the `JAVA_HOME` variable if necessary (must be at least 1.8):
+
+    export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_181"
+    
 If using JetBrains Toolbox, the path will be something more like:
  
     export PATH=$PATH:/c/users/drew/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/163.12024.16/plugins/maven/lib/maven3/bin
 
 You can search for it via:
 
-    find /c/users/drew/AppData/Local/JetBrains/Toolbox/apps/IDEA-U -name mvn.bat
+    find /c/users/drew/AppData/Local/JetBrains/Toolbox/apps/IDEA-U -name mav.cmd
 
 Make sure to use Maven 3.
 
