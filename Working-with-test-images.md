@@ -35,7 +35,7 @@ com.drew.tools.ProcessAllImagesInFolderUtility --text "/path/to/metadata-extract
 .NET ([Source](https://github.com/drewnoakes/metadata-extractor-dotnet/blob/master/MetadataExtractor.Tools.FileProcessor/Program.cs)):
 
 ```plain
-MetadataExtractor.FileProcessor.exe --text "/path/to/metadata-extractor-images"
+MetadataExtractor.Tools.FileProcessor.exe --text "/path/to/metadata-extractor-images"
 ```
 
 # Unit testing
