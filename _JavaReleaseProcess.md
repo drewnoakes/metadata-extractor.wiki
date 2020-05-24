@@ -8,34 +8,34 @@
 
 READ THIS: http://central.sonatype.org/pages/apache-maven.html
 
-Can use Maven from IntelliJ, but need to install GPG.
+### Maven
 
-Can also use Maven from Git Bash provided path is set correctly. That is something like:
+Make sure to use Maven 3. Can use Maven from IntelliJ.
 
-    export PATH=$PATH:/c/Program\ Files\ \(x86\)/JetBrains/IntelliJ\ IDEA\ 2016.1/plugins/maven/lib/maven3/bin
-    export PATH=$PATH:/c/Program\ Files/Java/jdk1.7.0_79/bin
+```
+alias mvn=/c/Users/drnoakes/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/201.7223.91/plugins/maven/lib/maven3/bin/mvn
+```
+
+### Java
 
 Set the `JAVA_HOME` variable if necessary (must be at least 1.8):
 
-    export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_181"
+```
+export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_181"
+```
 
-If using JetBrains Toolbox, the path will be something more like:
+### GPG
 
-    export PATH=$PATH:/c/users/drew/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/163.12024.16/plugins/maven/lib/maven3/bin
-
-You can search for it via:
-
-    find /c/users/[drew]/AppData/Local/JetBrains/Toolbox/apps/IDEA-U -name mvn.cmd
-
-Make sure to use Maven 3.
+Need to install GPG.
 
 http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
-    gpg --gen-key
-    gpg --list-keys
-    gpg --list-secret-keys
-    gpg --keyserver hkp://pgp.mit.edu --recv-keys <PUT_KEY_HERE>
-
+```
+gpg --gen-key
+gpg --list-keys
+gpg --list-secret-keys
+gpg --keyserver keyserver.ubuntu.com --send-keys <PUT_KEY_HERE>
+```
 
 ## Quality checks
 
@@ -54,7 +54,9 @@ http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
 - Clean, build, then deploy to Sonatype OSS staging for review:
 
-        mvn clean deploy
+```
+mvn clean deploy
+```
 
 - Review the deployed artifacts via the [Sonatype OSS web UI][2].
 
@@ -62,11 +64,15 @@ http://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/
 
 Once happy with the deploy, it can be released via:
 
-    mvn nexus-staging:release
+```
+mvn nexus-staging:release
+```
 
 Or to drop it:
 
-    mvn nexus-staging:drop
+```
+mvn nexus-staging:drop
+```
 
 After a time, it will appear on [Maven Central][3].
 
@@ -74,12 +80,16 @@ After a time, it will appear on [Maven Central][3].
 
 - Tag the commit:
 
-        git tag 2.10.1
+```
+git tag 2.10.1
+```
 
 ## Push
 
-    git push
-    git push --tags
+```
+git push
+git push --tags
+```
 
 ## Make GitHub release
 
