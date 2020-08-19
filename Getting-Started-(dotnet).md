@@ -4,7 +4,7 @@ or via a download from the [releases page](https://github.com/drewnoakes/metadat
 Using this library is straightforward.  Conceptually there are two steps to its usage:
 
 1. Read `Directory` objects from an image
-2. Query the `Diretory` objects to retrieve one or more values
+2. Query the `Directory` objects to retrieve one or more values
 
 NOTE:
 
