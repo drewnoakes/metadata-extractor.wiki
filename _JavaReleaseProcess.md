@@ -13,7 +13,7 @@ READ THIS: http://central.sonatype.org/pages/apache-maven.html
 Make sure to use Maven 3. Can use Maven from IntelliJ.
 
 ```
-alias mvn=/c/Users/drnoakes/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/201.7223.91/plugins/maven/lib/maven3/bin/mvn
+alias mvn=/c/Users/drnoakes/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/211.7628.21/plugins/maven/lib/maven3/bin/mvn
 ```
 
 ### Java
@@ -21,7 +21,7 @@ alias mvn=/c/Users/drnoakes/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/201
 Set the `JAVA_HOME` variable if necessary (must be at least 1.8):
 
 ```
-export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_181"
+export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_321"
 ```
 
 ### GPG
@@ -81,7 +81,7 @@ After a time, it will appear on [Maven Central][3].
 - Tag the commit:
 
 ```
-git tag 2.10.1
+git tag 2.17.0
 ```
 
 ## Push
