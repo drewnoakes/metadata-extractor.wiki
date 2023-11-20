@@ -13,7 +13,7 @@ READ THIS: http://central.sonatype.org/pages/apache-maven.html
 Make sure to use Maven 3. Can use Maven from IntelliJ.
 
 ```
-alias mvn=/c/Users/drnoakes/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/211.7628.21/plugins/maven/lib/maven3/bin/mvn
+alias mvn=/c/Users/drnoakes/AppData/Local/JetBrains/Toolbox/apps/IDEA-C/ch-0/232.10227.8/plugins/maven/lib/maven3/bin/mvn
 ```
 
 ### Java
@@ -21,7 +21,7 @@ alias mvn=/c/Users/drnoakes/AppData/Local/JetBrains/Toolbox/apps/IDEA-U/ch-0/211
 Set the `JAVA_HOME` variable if necessary (must be at least 1.8):
 
 ```
-export JAVA_HOME="C:\Program Files\Java\jdk1.8.0_321"
+export JAVA_HOME="C:\Program Files\Java\jdk-18.0.2.1"
 ```
 
 ### GPG
