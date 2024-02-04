@@ -28,6 +28,14 @@ You can also browse the text files to look for places where the libraries differ
 
 Unlike most projects, we tend to avoid adding many unit tests. Instead, we use the `metadata-extractor-images` repo to track regressions. Often, adding several variations of images that exercise a piece of code does a better job of ensuring correctness than a handwritten unit test.
 
+# Java / .NET runtime versions
+
+Output will vary slightly, depending upon the framework version. For example, exception strings change, and even the [presentation of floating point numbers can change](https://devblogs.microsoft.com/dotnet/floating-point-parsing-and-formatting-improvements-in-net-core-3-0/#making-the-formatter-ieee-754-2008-compliant).
+
+The text files in the repo are currently created using `net48` and Java 18. I'd like coverage of `net8.0` and other Java versions too but haven't worked out what to do with the diff files in such cases.
+
+If you are testing a scenario specific to a different framework, I'd suggest regenerating the text files using whatever framework you wish to target _without your code changes_. Then stage or commit any changes in order to get a clean baseline. Then, you can introduce your changes and re-run the generator to see the diff specific to your actual changes.
+
 # Extracting segments from test images
 
 However, there are cases that require bytes from the image file, usually from a known container (e.g. JPEG segment). Instead of adding the whole image, you can add a (small) segment to the source repository to assist with testing. There are several unit tests that demonstrate this process.
