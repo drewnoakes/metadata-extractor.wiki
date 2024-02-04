@@ -32,12 +32,12 @@ Unlike most projects, we tend to avoid adding many unit tests. Instead, we use t
 
 However, there are cases that require bytes from the image file, usually from a known container (e.g. JPEG segment). Instead of adding the whole image, you can add a (small) segment to the source repository to assist with testing. There are several unit tests that demonstrate this process.
 
-* Java [`ExifReaderTest.testStackOverflowOnRevisitationOfSameDirectory`](https://github.com/drewnoakes/metadata-extractor/blob/master/Tests/com/drew/metadata/exif/ExifReaderTest.java#L172)
-* .NET [`ExifReaderTest.TestStackOverflowOnRevisitationOfSameDirectory`](https://github.com/drewnoakes/metadata-extractor-dotnet/blob/master/MetadataExtractor.Tests/Formats/Exif/ExifReaderTest.cs#L146)
+* Java [`ExifReaderTest.testStackOverflowOnRevisitationOfSameDirectory`](https://github.com/drewnoakes/metadata-extractor/blob/main/Tests/com/drew/metadata/exif/ExifReaderTest.java#L172)
+* .NET [`ExifReaderTest.TestStackOverflowOnRevisitationOfSameDirectory`](https://github.com/drewnoakes/metadata-extractor-dotnet/blob/main/MetadataExtractor.Tests/Formats/Exif/ExifReaderTest.cs#L146)
 
 The library has a command line tool for extracting segments from JPEG files.
 
-* Java [`com.drew.tools.ExtractJpegSegmentTool`](https://github.com/drewnoakes/metadata-extractor/blob/master/Source/com/drew/tools/ExtractJpegSegmentTool.java)
+* Java [`com.drew.tools.ExtractJpegSegmentTool`](https://github.com/drewnoakes/metadata-extractor/blob/main/Source/com/drew/tools/ExtractJpegSegmentTool.java)
 * .NET [`MetadataExtractor.Tools.JpegSegmentExtractor.Program`](https://github.com/drewnoakes/metadata-extractor-dotnet/blob/main/MetadataExtractor.Tools.JpegSegmentExtractor/Program.cs)
 
 But again, before extracting segments, ask yourself whether adding the image to the _metadata-extractor-images_ repository, manually checking the initial metadata file, and later seeing regressions (or improvements) happen automatically via diffs is very useful. Testing the whole image does a much better job of assuring the software works correctly in most cases.

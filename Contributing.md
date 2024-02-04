@@ -1,1 +1,1 @@
-See [CONTRIBUTING.md](https://github.com/drewnoakes/metadata-extractor/blob/master/CONTRIBUTING.md).
+See [CONTRIBUTING.md](https://github.com/drewnoakes/metadata-extractor/blob/main/CONTRIBUTING.md).
