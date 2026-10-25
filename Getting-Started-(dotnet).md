@@ -10,7 +10,7 @@ NOTE:
 
 * These examples are based upon version 2 of the API.  Earlier versions may differ slightly.
 * `using` directives and exception handling code have been omitted for clarity.
-* Fully-featured sample classes are [available in the source distribution](https://github.com/drewnoakes/metadata-extractor-dotnet/tree/master/MetadataExtractor.Samples/).
+* Fully-featured sample classes are [available in the source distribution](https://github.com/drewnoakes/metadata-extractor-dotnet/tree/main/MetadataExtractor.Samples/).
 
 ----
 

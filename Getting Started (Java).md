@@ -11,7 +11,7 @@ NOTE:
 
 * These examples are based upon version 2.7.2 of the API.  Earlier versions may differ slightly.
 * `import` statements and exception handling code have been omitted for clarity.
-* Fully-featured sample classes are [available in the source distribution](https://github.com/drewnoakes/metadata-extractor/tree/master/Samples/com/drew/metadata).
+* Fully-featured sample classes are [available in the source distribution](https://github.com/drewnoakes/metadata-extractor/tree/main/Samples/com/drew/metadata).
 
 ----
 
